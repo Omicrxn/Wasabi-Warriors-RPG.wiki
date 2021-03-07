@@ -527,6 +527,7 @@ In the save game folder will be all the saved games.
 
 ### Concept Discovery
 
+>**DOCUMENTATION**<br>
 >Welcome page<br>
 >GDD (Game Design Document)<br>
 >TDD (Tech Design Document)<br>
@@ -539,109 +540,103 @@ In the save game folder will be all the saved games.
 
 ### Vertical Slice
 
+>**GENERAL**<br>
 >Game resolution: 1280x720px@60fps, support for windowed mode and fullscreen<br>
 >Maximum memory usage must be under 256 MB (RAM)<br>
 >GOD mode (F10): no-damage, fly-around mode, show bounds, visual debug info…<br>
->Turn-based battle system (`Research: RPG Turn-based Combat`)<br>
+>Turn-based battle system (`Research: RPG Turn-based Combat`)<br><br>
+>**SCREEN: LOGO**<br>
 >Team logo: custom art, avoid plain text<br>
->AUDIO: Sound FX characteristic for the logo<br>
+>AUDIO: Sound FX characteristic for the logo<br><br>
+>**SCREEN: TITLE**<br>
 >Game title, custom art, avoid plain text<br>
 >Game SAVE/LOAD state to/from external file<br>
 >AUDIO: Sound FX characteristic for the title appearing<br>
 >AUDIO: Music track specific for the screen<br>
 >UI: Main game menu (custom font): START - CONTINUE - OPTIONS - EXIT<br>
->UI: AUDIO: Buttons/controls fx feedback sounds<br>
->Implement a TOWN map with at least 3 locations to visit (i.e. House, Tavern,
-Graveyard...)<br>
+>UI: AUDIO: Buttons/controls fx feedback sounds<br><br>
+>**SCREEN: GAMEPLAY**<br>
+>Implement a TOWN map with at least 3 locations to visit (i.e. House, Tavern, Graveyard...)<br>
 >Implement at least **2 Playable Characters**, available as the base Team Party<br>
 >Implement at least **3 NPC Characters** (town people, wizard, tavern…)<br>
->Implement at least **4 Dialogs** with branching with NPC characters (`Research:
-Dialog System`)<br>
+>Implement at least **4 Dialogs** with branching with NPC characters (`Research: Dialog System`)<br>
 >INPUTS: Keyboard/Gamepad inputs supported<br>
 >UI: PAUSE menu available on pause<br>
 >AUDIO: Music track specific for the screen<br>
->AUDIO: Music effects fade-in/fade-out, lower volume on PAUSE<br>
->Implement at least **3 Types of Enemies** (or Boss) with different stats
-(`Research: RPG Enemies AI`)
-<br>
->Implement turn-based combat system, players and enemies should alternate attacks
-(`Research: RPG Turn-based Combat`)<br>
->UI: Implement a minimal menu to choose next player actions. (`Research: RPG UI
-Menus`)<br>
+>AUDIO: Music effects fade-in/fade-out, lower volume on PAUSE<br><br>
+>**SCREEN: BATTLE**<br>
+>Implement at least **3 Types of Enemies** (or Boss) with different stats (`Research: RPG Enemies AI`)<br>
+>Implement turn-based combat system, players and enemies should alternate attacks (`Research: RPG Turn-based Combat`)<br>
+>UI: Implement a minimal menu to choose next player actions. (`Research: RPG UI Menus`)<br>
 
 ### Alpha
 
+>**GENERAL**<br>
 >Screens and battle transitions (`Research: Camera Battle Transitions`)<br>
->UI: All controls must support multiple states: NORMAL, HOVER/SELECTED, PRESSED,
-DISABLED<br>
->GitHub Actions automated builds (`Research: Automated builds CI + CD`)
-<br>
->Assets/Resources loaded from one or multiple ZIP files (`Research: Assets ZIP
-Management`)<br>
->ANIM: Animated logo in/out (`Research: Easing for UI Animations`)<br>
->ANIM: Title animation with easings (`Research: Easing for UI Animations`)<br>
+>UI: All controls must support multiple states: NORMAL, HOVER/SELECTED, PRESSED, DISABLED<br><br>
+>**BUILD**<br>
+>GitHub Actions automated builds (`Research: Automated builds CI + CD`)<br>
+>Assets/Resources loaded from one or multiple ZIP files (`Research: Assets ZIP Management`)<br><br>
+>**SCREEN: LOGO**<br>
+>ANIM: Animated logo in/out (`Research: Easing for UI Animations`)<br><br>
+>**SCREEN: TITLE**<br>
+>ANIM: Title animation with easings (`Research: Easing for UI Animations`)<br><br>
+>**SCREEN: OPTIONS**<br>
 >UI: Basic game config options implemented with custom font<br>
 >UI: OPTION: GRAPHICS: Full Screen mode selection<br>
 >UI: OPTION: GRAPHICS: VSync enabled<br>
 >UI: OPTION: AUDIO: Music volume slider<br>
 >UI: OPTION: AUDIO: Fx sounds volume slider<br>
 >AUDIO: Sound feedback for buttons and sliders<br>
->AUDIO: Music track specific for the screen<br>
->Implement a DUNGEON map with at least 3 map-puzzles to solve (i.e. Activate level,
-Move rock, Push button…)<br>
->Implement at least **6 Types of Items** to collect (i.e. Keys, Fruits, Mana, Magic
-Orb...)<br>
->Implement at least **3 Quests** (i.e. speak with some NPC, kill some enemy, find
-some Item) (`Research: Quests and Missions`)<br>
->AUDIO: Minimum of 10 fx game sounds implemented<br>
->UI: Implement a minimal menu system: **Characters Stats**, **Inventory Items**
-(`Research: RPG UI Menus, RPG Progression`)<br>
+>AUDIO: Music track specific for the screen<br><br>
+>**SCREEN: GAMEPLAY**<br>
+>Implement a DUNGEON map with at least 3 map-puzzles to solve (i.e. Activate level, Move rock, Push button…)<br>
+>Implement at least **6 Types of Items** to collect (i.e. Keys, Fruits, Mana, Magic Orb...)<br>
+>Implement at least **3 Quests** (i.e. speak with some NPC, kill some enemy, find some Item) (`Research: Quests and Missions`)<br>
+>AUDIO: Minimum of 10 fx game sounds implemented<br><br>
+>**SCREEN: STATS MENU**<br>
+>UI: Implement a minimal menu system: **Characters Stats**, **Inventory Items** (`Research: RPG UI Menus, RPG Progression`)<br><br>
+>**SCREEN: BATTLE**<br>
 >AUDIO: Sound feedback for menus controls<br>
 >AUDIO: Minimum of 10 fx player/enemies sounds implemented<br>
->Group movement<br>
->Group movement<br>
->Group movement<br>
->Group movement<br>
->Group movement<br>
+>AUDIO: Music track specific for the screen<br><br>
+>**SCREEN: BATTLE**<br>
+>Custom background with victory/lose messages (custom font)<br>
+>AUDIO: Music track specific for the screen<br>
 
-### 0.4
+### Gold
 
->UI Menu<br>
->Allies random spawn<br>
-
-### 0.5
-
->Enemies random spawn<br>
->Enemies AI<br>
-
-### 0.6
-
->Battle sistem<br>
->Minimap<br>
-
-### 0.7
-
->Fog of war<br>
->Portal and Hero Location<br>
-
-### 0.8
-
->Boss<br>
->New characters<br>
-
-### 0.9
-
->Polish<br>
->Bugs fixed<br>
-
-### 1.0
-
->Last bugs fixed<br>
-
+>**GENERAL**<br>
+>UI: All controls and menus must be animated (`Research: Easing and Splines for UI Animations`)<br>
+>Game Webpage: Use GitHub Pages with some customization for the game<br>
+>Game trailer: A short trailer (under 2 minutes) to sell the game and show its key features. Trailer must include actual gameplay.<br><br>
+>**BUILD**<br>
+>Game installer with custom game icon, executable properties (metadata) (`Research: Installer Creation`)<br><br>
+>**SCREEN: TITLE**<br>
+>UI: ANIM: Animated menu, responsive, visual feedback… (`Research: Easing and Splines for UI Animations`)<br><br>
+>**SCREEN: OPTIONS**<br>
+>UI: OPTION: CONTROLS: Gamepad configuration<br>
+>ANIM: Animated options menu, responsive, visual feedback...<br><br>
+>**SCREEN: GAMEPLAY**<br>
+>UI: PAUSE menu animated with feedback (custom font)<br>
+>AUDIO: PAUSE menu in/out animation with audio feedback<br>
+>UI: ANIM: Interface elements should be animated with visual feedback<br>
+>UI: AUDIO: Sound feedback for the interface elements (when required)<br><br>
+>**SCREEN: STATS MENU**<br>
+>UI: Allow basic Items selection and USE (HP/MP items)<br>
+>ANIM: Animated stats menu, responsive, visual feedback...<br>
+>AUDIO: Sound feedback for buttons and other controls<br><br>
+>**SCREEN: BATTLE**<br>
+>FX: Implement at least **5 Particle Systems** (`Research: Particle System`)<br>
+>ANIM: Animated battle menu, responsive, visual feedback...<br><br>
+>**SCREEN: ENDING**<br>
+>UI: Minimal menu to CONTINUE or RETURN to TITLE<br>
+>ANIM: In/out animations (easings) for ending messages<br>
+>AUDIO: Sounds for messages and animations<br>
 
 # External libraries 
 
-We will be using STL and SDL libraries, also brofiller.
+We will be using STL and SDL libraries, and also Optick for profiling.
 
 # Build delivery method.
 
