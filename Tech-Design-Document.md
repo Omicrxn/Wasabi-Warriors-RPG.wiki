@@ -572,6 +572,33 @@ Menus`)<br>
 ### Alpha
 
 >Screens and battle transitions (`Research: Camera Battle Transitions`)<br>
+>UI: All controls must support multiple states: NORMAL, HOVER/SELECTED, PRESSED,
+DISABLED<br>
+>GitHub Actions automated builds (`Research: Automated builds CI + CD`)
+<br>
+>Assets/Resources loaded from one or multiple ZIP files (`Research: Assets ZIP
+Management`)<br>
+>ANIM: Animated logo in/out (`Research: Easing for UI Animations`)<br>
+>ANIM: Title animation with easings (`Research: Easing for UI Animations`)<br>
+>UI: Basic game config options implemented with custom font<br>
+>UI: OPTION: GRAPHICS: Full Screen mode selection<br>
+>UI: OPTION: GRAPHICS: VSync enabled<br>
+>UI: OPTION: AUDIO: Music volume slider<br>
+>UI: OPTION: AUDIO: Fx sounds volume slider<br>
+>AUDIO: Sound feedback for buttons and sliders<br>
+>AUDIO: Music track specific for the screen<br>
+>Implement a DUNGEON map with at least 3 map-puzzles to solve (i.e. Activate level,
+Move rock, Push button…)<br>
+>Implement at least **6 Types of Items** to collect (i.e. Keys, Fruits, Mana, Magic
+Orb...)<br>
+>Implement at least **3 Quests** (i.e. speak with some NPC, kill some enemy, find
+some Item) (`Research: Quests and Missions`)<br>
+>AUDIO: Minimum of 10 fx game sounds implemented<br>
+>UI: Implement a minimal menu system: **Characters Stats**, **Inventory Items**
+(`Research: RPG UI Menus, RPG Progression`)<br>
+>AUDIO: Sound feedback for menus controls<br>
+>AUDIO: Minimum of 10 fx player/enemies sounds implemented<br>
+>Group movement<br>
 >Group movement<br>
 >Group movement<br>
 >Group movement<br>
