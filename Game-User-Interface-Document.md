@@ -5,29 +5,27 @@
 4. Pause Menu
 5. Inventory & Stats Menu
 6. Battle UI
-7. Ending Screen
+
 
 ## Main Menu
 ### _Main Menu flow diagram_
-### Main Menu wireframe
+### Main Menu layout
 
 ## Options Menu
 ### _Options Menu flow diagram_
-### Options Menu wireframe
+### Options Menu layout
 
 ## HUD
 ### HUD wireframe
 
 ## Pause Menu
 ### _Pause Menu flow diagram_
-### Pause Menu wireframe
+### Pause Menu layout
 
 ## Inventory & Stats Menu
 ### _Inventory & Stats flow diagram_
-### Inventory & Stats Menu wireframe
+### Inventory & Stats Menu layout
 
 ## Battle UI
 ### _Battle UI flow diagram_
-### Battle UI wireframe
-
-## Ending Screen
+### Battle UI layout
