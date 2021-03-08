@@ -26,4 +26,5 @@ Battle UI
 
 ## Battle UI
 ### _Battle UI flow diagram_
+![](https://github.com/Omicrxn/Project-II-RPG/blob/master/docs/Wiki/Battle%20Loop.png)
 ### Battle UI layout
