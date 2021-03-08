@@ -37,48 +37,63 @@ The game is developed unique and exclusively for PC. The project will be develop
 
 # Technical goals
 
+An idea on what are the goals of the game. If there are any innovative technical aspect that has never been done before or if there is an experimental mechanic, they will be explained at this section.
+
 - Top down 2D orthogonal view: The game city will be built based on tiles, with some animated and interactive parts of the map.
 - Randomly generated battles: While the character walks and explores the city, they may have to face some imminent enemies and threats. Although there will be some already predefined battles to build the storyline, there will also take place other extra fights to gain resources and prepare yourself to fight the actual bosses. They will appear randomly but with some conditioning factors such as distance traveled or time passed. To make sure that it is not a nuisance or entanglement to continue the with game.
 - Party members management: There will take place 4 different party members, each one with their own character, abilities and appearance. The player will be allowed to change them at any moment during the gameplay, due to the fact that some actions will only be allowed with an specific party member. The battle will also be based on the party members, attacking and defending themselves, each turn a different one.
 
 # Technical Risks and Alternatives
 
+The technical risks of a game are all the difficulties and complications that the team may encounter while developing it. Most of this risks should be followed by a solution or alternative. This gives a feeling of control to the team, especially if one of the stated risks with solution arises.
+
 - Rendering: In order to optimize to the maximum the graphical part of the game. We will have to take into account the rendering for the different elements on screen, such as the map itself, NPCs, decoration particles, etc. Possible solutions we are thinking about is to render at each moment what is near the player.
 - Party members management: Although it's a nice feature, we may encounter some problem to manage the different enemies simultaneously, and being able to change them at any moment, having the information of the specific party member at any time. It's also important to be able to access them at any place in the code because they will not only be used when walking and interacting in the map, but also during the battles. At the moment, we are going to manage them as separated entities, all of them with a common parent, having their own information separately, but with the common variables and stats saved in an XML file.
 
-# Target Platform
-
-|   Hardware	|    Requirements	| 
-|:--	|:--	|
-| CPU	|  Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs)|
-| GPU	|  nVidia 4200M |  	
-| RAM | 8192 MB 	|   
-| Free disk space	|  200 MB	|   	
-| SO	|  Windows 10 Enterprise	|
-
-# External Tools to develop
+# External Tools to Develop
 
 - Coding: Visual Studio 2019.
 - Art and design: Tiled, Adobe Photoshop 2020, Paint.
 - Task management: HacknPlan.
 - Project sharing and management: GitHub Desktop.
 
-# Branching
-
-We will have 3 main active branches: Master, Bug fixes and development
-
-In the development branch we will, for every new feature implemented in the game, create a new branch to avoid conflicts between two different features that are being implemented at the same time. This development branches will always merge and pull from Development.<br>
-Before pulling to Development you have to chek the code compiles and does not crash.<br>
-The only pushes that can be done in development branch are non-code related commits.<br>
-Once we have all the features implemented, we'll push from Development to Master.<br>
-All releases will be on Master.
-If a bug is found in a release we will use the bug fix branch. Here, no new features will be implementeted, only bug fixing. Once the bug is fixed we will push to Master (creating a new release) and to Development.
-
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/TDD/GBDiagram.png)
-<I>GitHub branching diagram</I>
-
-
 # Code Style Guidelines
+
+## Just-a-Glance Guideline
+
+This table lists some main coding conventions rules the team will follow when developing the project.<br>
+More specific questions and extended explanations will be written below.
+
+Code element | Convention | Example
+--- | :---: | ---
+Macros | ALL_CAPS | `#define MIN(a,b) (((a)<(b))?(a):(b))`
+Defines | ALL_CAPS | `#define PLATFORM_DESKTOP`
+Constants | lowerCase | `const int maxValue = 8`
+Struct | TitleCase | `struct Texture2D`
+Struct members |lowerCase | `texture.id`
+Enum | TitleCase | `TextureFormat`
+Enum members | ALL_CAPS | `UNCOMPRESSED_R8G8B8`
+Functions | TitleCase or prefixTitleCase | `InitWindow()`
+Variables | lowerCase | `screenWidth`
+Local variables | lowerCase | `playerPosition`
+Global variables | lowerCase | `fullscreen`
+Operators | value1*value2 | `int product = value*6;`
+Operators | value1/value2 | `int division = value/4;`
+Operators | value1 + value2 | `int sum = value + 10;`
+Operators | value1 - value2 | `int res = value - 5;`
+Pointers | MyType* pointer | `Texture2D* array;`
+float values | always x.xf | `float value = 10.0f`
+Ternary Operator | (condition)? result1 : result2 | `printf("Value is 0: %s", (value == 0)? "yes" : "no");`
+
+When dealing with braces or curly brackets, open-close them in aligned mode:
+```c
+void SomeFunction()
+{
+   // TODO: Do something here!
+}
+```
+When proposing new functions, please try to use a clear naming for function-name and functions-parameters, in case of doubt, open an issue for discussion.
+
 ## 1. Naming Conventions
 
 - All names should be written in English.
@@ -88,7 +103,7 @@ If a bug is found in a release we will use the bug fix branch. Here, no new feat
 ```
 
 if (isOpen)
-	Close()
+	Close();
 ```
 ```
 for (int i = 0; i < points; ++i)
@@ -98,7 +113,7 @@ for (int i = 0; i < points; ++i)
 ```
 
 
-**Variables**: must be in mixed case, starting with lower case.
+**Variables**: must be in camel case, starting with lower case.
 
 - Single name: 
 ```
@@ -125,7 +140,7 @@ void SetState(PlayerState* playerState)
 **Enums**: Must be all uppercase using underscore to separate words and in singular.
 ```
 PLAYER_STATE_MACHINE
- ```
+```
 - Enums items: must start with the name of the enum, followed by the name of the item. The name of the item must be in uppercase.
 ```
 STATE_IDLE
@@ -145,7 +160,6 @@ PSM_TURN_RIGHT
 ```
 PLAYER_STATE playerState;
 ```
-
 
 - When referring to an enum item, simply write its name.
 ```
@@ -289,7 +303,7 @@ multiply(matrix);
 
 **Comments**:
 
-- Put a descriptive comment before a logical block of code. Use // comments rather than	/* ... */    comments.
+- Put a descriptive comment before a logical block of code. Use // comments rather than	/* ... */ comments.
 ```
 // do X
 ...
@@ -299,7 +313,6 @@ multiply(matrix);
 ```
 int player //Player x coordinate
 ```
-
 
 ## 2. Variables
 
@@ -314,8 +327,6 @@ speed = maxSpeed
 ```
 int i, j, k, l
 ```
-
-
 
 - After its declaration, always initialize them.
 	- Pointers must be initialized with default nullptr (over NULL).
@@ -350,7 +361,6 @@ char* name = nullptr`
 **Structs**:
 - It is preferred to use global variables.
 
-
 ## 3. Loops
 
 - do-while loops can be avoided.
@@ -365,7 +375,7 @@ while (true)
 
 ## 4. Conditionals
 
-- If: when using ifs avoid the use of operators whenever possible
+- If: when using ifs avoid the use of operators whenever possible.
 ```
 if (isOpen) {}
 ```
@@ -373,11 +383,10 @@ if (isOpen) {}
 if (!isOpen) {}
 ```
 
-- the conditional should be put on a separate line
+- The conditional should be put on a separate line.
 ```
 if (isOpen)
 	Close()
-
 ```
 
 - When working with booleans, put their true form in the if-part and leave the negative one for the else-part.
@@ -388,7 +397,6 @@ else
 	Open()
 ```
 
-
 - If there is only one sentence after the if-else statement, don’t use brackets.
 ```
 if (isOpen)
@@ -397,43 +405,38 @@ else
 	Open()
 ```
 ```
-if (isHit) {
+if (isHit)
+{
 	speed--;
 	ApplySpeed();
 }
 
-
-
 if (isHit) {}
 else if (!isHit) {}
-
 ```
-
 
 ## 5. Classes and structs
 Use a struct when the class is essentially a data structure.
 
 - Class elements must be written in this order
-
 ```
-Class SomeClass {
+Class SomeClass
+{
 public:
-	constructor and destructor
+	constructors and destructors
+
 	public functions and methods
+
 private:
 	private functions and methods
 
 public:
 	public variables
-private: 
-private variables
 
+private: 
+        private variables
 };
 ```
-
-
-
-
 
 ## XML
 
@@ -455,7 +458,6 @@ Animations:
 ```
 
 Map types:
-
 ```
 <map type="0">
 	<rooms>
@@ -481,40 +483,66 @@ Map types:
 				<door direction="3"/>
 			</doors>
 		</room>
-
 	</rooms>
 </map>
 
 ```
 
-
-# UML
+# UML (Code Organization Overview)
 
 The following UML provides an overview of the structure of the code. However, the UML, such as the rest of this document, is expected to evolve. Later in the development, we will extend it with specific class UMLs - one for the EntityFactory and one for the Gui.<br><br>
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/TDD/general_UML.png)
 <I>General UML for the game</I>
 
+# Branch Workflow
 
-# Target hardware
+We will have 3 main active branches: Master, Bug fixes and development
 
-UPC CITM Computers <br>
+In the development branch we will, for every new feature implemented in the game, create a new branch to avoid conflicts between two different features that are being implemented at the same time. This development branches will always merge and pull from Development.<br>
+Before pulling to Development you have to check the code compiles and does not crash.<br>
+The only pushes that can be done in development branch are non-code related commits.<br>
+Once we have all the features implemented, we'll push from Development to Master.<br>
+All releases will be on Master.
+If a bug is found in a release we will use the bug fix branch. Here, no new features will be implemented, only bug fixing. Once the bug is fixed we will push to Master (creating a new release) and to Development.
 
-|   Hardware	|    Recommended requirements	| Minimum requirements	 | 
-|:--	|:--	|:--	|
-| CPU	|  Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs)| Intel Core i3| 
-| GPU	|  nVidia 4200M |  	Integred |
-| Free RAM | 100 MB 	| 100 MB | 
-| Free disk space	|  200 MB	|    200 MB	| 
-| SO	|  Windows 10 |Windows 10| 
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/TDD/GBDiagram.png)
+<I>GitHub branching diagram</I>
 
-# Performance budged
+# Code Reviews
+The main goal of code reviews is that the quality of the code is improving over time. When reviewing a code, while it assures that everything is correct, it also helps to understand the code better. In this section, the conventions (or programs) that the team uses to review code are described.
 
-The game will run at 60 frames per second.
+As we are a small team, we do not plan to use any external tool to make code reviews, because we will comment any problem or issue directly among each other. Although that, in case we don't have time to meet each other to comment anything, we will use **Review Assistant**, a code review tool for Visual Studio. This code review tool allows you to create review requests and respond to them without leaving Visual Studio.
 
-# Data Layout
+# Performance Budgets
+As with money, a game also has performance limitations. These can go from hardware limitation to software. This performance budget is not perfect, since it can change as the game progresses. Its purpose is to give the developers a general idea of how the game may look/be like at the end of the production. It also helps to get a realistic expectation of the final result.
+
+- Game resolution: 1280x720px@60fps, support for windowed mode and fullscreen<br>
+- Maximum memory usage must be under 256 MB (RAM)<br>
+- Game SAVE/LOAD state to/from external file<br>
+- Keyboard/Gamepad inputs supported<br>
+- VSync enabled<br>
+- Game installer with custom game icon, executable properties (metadata)<br>
+- The game must free all the memory when performing the game loop. **NO MEMORY LEAKS!**<br>
+
+The game is expected to work in any computer with the minimum requirements defined down below. There is no needed external software to run the game, just the operative system.
+
+# Hardware and Software Requirements
+
+**UPC CITM Computers**<br>
+
+| Hardware | Recommended requirements | Minimum requirements |
+|:--|:--|:--|
+| CPU | Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs) | Intel Core i3 |
+| GPU | nVidia 4200M | Integred |
+| Free RAM | 100 MB | 100 MB |
+| Free disk space | 200 MB | 200 MB |
+| SO | Windows 10 | Windows 10 |
+
+# Data Organization
+
+## Data Layout
 
 We will have all the game files inside the game folder. Inside the game folder there will be all the dlls and the data folder.
-
 
 Inside the data folder there will be assets, maps and save games.
 
@@ -522,6 +550,13 @@ Assets will be distributed in textures and sounds. Textures in map textures and 
 In the map folder will be 2 more folders, one for map types and the other for the rooms (distributed in diferent pulls).<br>
 In the save game folder will be all the saved games.
 
+## Data Sharing
+
+The system used to share data will be described here, including a list of the programs needed. Also, a description of the delivery method.
+
+### Build delivery method.
+
+We will be using AppVeyor to draft a new release on every commit in the Development branch, as the commits in the Development branch will always be a new feature implemented, we will have a release for every feature implemented.
 
 # Version list
 
@@ -634,12 +669,8 @@ In the save game folder will be all the saved games.
 >ANIM: In/out animations (easings) for ending messages<br>
 >AUDIO: Sounds for messages and animations<br>
 
-# External libraries 
+# External Libraries 
 
-We will be using STL and SDL libraries, and also Optick for profiling.
-
-# Build delivery method.
-
-We will be using AppVeyor to draft a new release on every commit in the Development branch, as the commits in the Development branch will always be a new feature implemented, we will have a release for every feature implemented.
+We will be using STL and SDL libraries, and also Optick for profiling. If during the development process we need add any other external library, it will be added here.
 
 <p align="left"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible">< Previous</a><span align="right"><a a href=""> </a><span align="right"><a a href="">|</a><span align="right"><a a href=""> </a><span align="right"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan">Next ></a></span></p>
