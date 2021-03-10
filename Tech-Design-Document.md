@@ -496,17 +496,7 @@ The following UML provides an overview of the structure of the code. However, th
 
 # Branch Workflow
 
-We will have 3 main active branches: Master, Bug fixes and development
-
-In the development branch we will, for every new feature implemented in the game, create a new branch to avoid conflicts between two different features that are being implemented at the same time. This development branches will always merge and pull from Development.<br>
-Before pulling to Development you have to check the code compiles and does not crash.<br>
-The only pushes that can be done in development branch are non-code related commits.<br>
-Once we have all the features implemented, we'll push from Development to Master.<br>
-All releases will be on Master.
-If a bug is found in a release we will use the bug fix branch. Here, no new features will be implemented, only bug fixing. Once the bug is fixed we will push to Master (creating a new release) and to Development.
-
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/TDD/GBDiagram.png)
-<I>GitHub branching diagram</I>
+As we are a small team with few members, we are going to work all in the same branch ('main'), this way we avoid unnecessary and overwhelming structures, because at the end the conflicts we will have will be minimal.
 
 # Code Reviews
 The main goal of code reviews is that the quality of the code is improving over time. When reviewing a code, while it assures that everything is correct, it also helps to understand the code better. In this section, the conventions (or programs) that the team uses to review code are described.
