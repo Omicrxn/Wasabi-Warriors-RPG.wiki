@@ -13,6 +13,7 @@ Battle UI
 
 ## HUD
 ### HUD wireframe
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/HUD.png)
 
 ## Pause Menu
 ### _Pause Menu flow diagram_
@@ -21,7 +22,7 @@ Battle UI
 
 ## Inventory & Stats Menu
 ### _Inventory & Stats flow diagram_
-![](https://github.com/Omicrxn/Project-II-RPG/blob/master/docs/Wiki/Inventory%20and%20Stats%20menu.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Inventory%20Menu.png)
 ### Inventory & Stats Menu layout
 
 ## Battle UI
