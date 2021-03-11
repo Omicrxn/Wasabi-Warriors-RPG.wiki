@@ -1,1 +1,17 @@
-# GDD: Wasabi Warriors
+# Main Index
+
+* [Project Description]()
+* [Narrative Structure]()
+  * [Storyline]()
+  * [Characters]()
+* [Gameplay]()
+  * [Core Game Pillars]()
+  * [Main Mechanics]()
+  * [Combat System & Basic AI]()
+  * [Core Game Loop]()
+  * [Goals]()
+  * [Items]()
+  * [Puzzles]()
+* [Level Design]()
+  * [Maps]()
+  * [Buildings]()
