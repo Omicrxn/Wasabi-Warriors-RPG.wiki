@@ -63,3 +63,13 @@ During the gameplay, all the songs and fx will be reproduced at 85% due to the v
 |[footstep.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/footstep.ogg)|Audio used when the player is walking in any scenario of the game.|
 |[select.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/select.ogg)|Audio used when the player selects an option.|
 
+## TECNOLOGY
+
+**Platform:**
+PC
+
+**File format:**
+The format used in all the audios is in format ogg.
+
+**Naming conventions:**
+In all the audio files used in this project will be used the snake case convenion (ex: city_background.ogg)
