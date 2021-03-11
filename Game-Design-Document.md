@@ -3,10 +3,15 @@
 * [Project Description]()
 * [Narrative Structure]()
   * [Storyline]()
+    * [Introduction]()
+    * [In-game Plot]()
   * [Characters]()
+    * [Main Characters]()
+    * [Non-player Characters]()
 * [Gameplay]()
   * [Core Game Pillars]()
   * [Main Mechanics]()
+  * [Controls]()
   * [Combat System & Basic AI]()
   * [Core Game Loop]()
   * [Goals]()
@@ -23,9 +28,7 @@ Wasabi Warriors is a Role-Playing Game with a theme based into an urban japanese
 ## Storyline
 ### Introduction
 
-### In-game plot
-
-### Ending
+### In-game Plot
 
 ## Characters
 ### Main Characters
@@ -38,7 +41,7 @@ Wasabi Warriors is a Role-Playing Game with a theme based into an urban japanese
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleofficeworker1.png) | ? | ? | ? |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemalebakerIdle1.png) | ? | ? | ? |
 
-### Non-player Characters
+### Non-player Characters (NPC)
 | Image | Overview |
 | :---: | :--- |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malepunk1.png) | ? |
@@ -53,6 +56,15 @@ Wasabi Warriors is a Role-Playing Game with a theme based into an urban japanese
 
 ## Main Mechanics
 
+## Controls
+
+| Key | Button | Action |
+| :---: | :---: | :---: |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/W_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Up.png) | **Move up** |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/S_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Down.png) | **Move down** |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/A_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Left.png) | **Move left** |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/D_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Right.png) | **Move right** |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_X.png) | **Interact** |
 
 ## Combat System & Basic AI
 
