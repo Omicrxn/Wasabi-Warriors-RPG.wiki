@@ -54,3 +54,12 @@ During the gameplay, all the songs and fx will be reproduced at 85% due to the v
 |[victory.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/victory.ogg)|Audio used when the player wins a combat.|
 |[defeat.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/defeat.ogg)|Audio used when the player loses a combat.|
 
+|Fx sound|Short audios that will be used as effects when the player does some actions to give more immersion of the game|
+|--------|--------------------------------------------------------------------------------------------------------------|
+|[back.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/back.ogg)|Audio used when the player is in  the menu and press back to return.|
+|[close_menu.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/close_menu.ogg)|Audio used when the player closes a menu.|
+|[confirmation.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/confirmation.ogg)|Audio used when the player confirms an option in the menu.|
+|[door_open.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/door_open.ogg)|Audio used when the player enters inside a building.|
+|[footstep.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/footstep.ogg)|Audio used when the player is walking in any scenario of the game.|
+|[select.ogg[(https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/select.ogg)|Audio used when the player selects an option.|
+
