@@ -61,5 +61,5 @@ During the gameplay, all the songs and fx will be reproduced at 85% due to the v
 |[confirmation.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/confirmation.ogg)|Audio used when the player confirms an option in the menu.|
 |[door_open.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/door_open.ogg)|Audio used when the player enters inside a building.|
 |[footstep.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/footstep.ogg)|Audio used when the player is walking in any scenario of the game.|
-|[select.ogg[(https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/select.ogg)|Audio used when the player selects an option.|
+|[select.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/select.ogg)|Audio used when the player selects an option.|
 
