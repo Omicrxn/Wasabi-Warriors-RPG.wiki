@@ -1,0 +1,56 @@
+## BASIC INFORMATION
+
+**Description:** (basic idea of what the game is about)
+
+
+**Genre:** RPG
+
+**Target Audience:**
+The target audience for this game is to everyone.
+
+|Role|Name|
+|----|----|
+| Product Owner|[Alejandro Ávila](https://github.com/Omicrxn)|
+|Project Manager|[Alejandro Ávila](https://github.com/Omicrxn)|
+|Game Design|[Carles López](https://github.com/carlesli), María Calle, [Yeray Tarifa](https://github.com/yeraytm)|
+|Game programming|[Ali Hassan](https://github.com/FeroXx07), [Bosco Barber](https://github.com/boscobarberesbert), [Yeray Tarifa](https://github.com/yeraytm)|
+|Game art|María Calle, [Carles López](https://github.com/carlesli)|
+
+Quality Assurance:
+
+
+## AUDIO PILLARS
+
+The first pillar to determine the aesthetic of the audio is the calm, relaxed music in the scenarios which go according with the theme of the city, which is urban Japan. Going on with the urban aesthetic, it is important to add some piece of hip hop in the songs, due to it keeps the essence and the scenarios where this is implemented feel more organic. Finally, the addition of traditional RPG songs and fx complements a lot with the type of music and makes a little reference to the firsts RPGs which used this kind of orchestral music.
+
+## MUSIC
+
+**Style:**
+The style of the hole soundtrack is calm, taking as a reference Lofi beats that fit the Japanese style in the art.
+Despite the main style used is calm, there are few soundtracks that are a bit different. One is more frenetic because it is the combat track and it is needed to tell the player to be alert to that situation.
+The other track used is a bit with suspense because the main character is in a cemetery.
+
+**Instrumentation:**
+The instrumentation needed for these soundtracks have been digital programs like Studio One 5 for the production and Audacity for editing the audio.
+
+**Recording/Engineering philosohpy:**
+During the production of the soundtrack have been recorded in a single track.
+
+**Dynamic Range:**
+During the gameplay, all the songs and fx will be reproduced at 85% due to the volumen is too high in certain moments and will remain without variations.
+
+## SOUND EFFECTS
+
+**Sound palette**
+
+|Background music|Music that will be used in all the scenarios of the game|
+|----------------|--------------------------------------------------------|
+|[battle.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/battle.ogg)|Audio used when the party of characters enter in battle. It has a faster rythm than other songs to make the player be alert.|
+|[house.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/house.ogg)|Audio used when the player is at his house. This is a calm track due to it gets to the player know that is a safe place.|
+|[menu.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/menu.ogg)|Audio used at the initial menu of the game. Relaxed music to give good vibes.|
+|[city_background.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/city_background.ogg)|Audio used when the player is walking in the streets of the city. Also relaxing music but with more rythm to let know that is a crowd city.|
+|[cemetery.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/cemetery.ogg)|Audio used when the player is at the cemetery visiting his master. This track is more focused on being a bit scarying.|
+|[restaurant.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/restaurant.ogg)|Audio used when the party is in a restaurant.|
+|[victory.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/victory.ogg)|Audio used when the player wins a combat.|
+|[defeat.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Music/defeat.ogg)|Audio used when the player loses a combat.|
+
