@@ -36,5 +36,5 @@ The art of this game, including characters and scenarios will be drawn in 2D usi
 ## Moodboard
 
 <p align="center">
-  <img width="1440" height="720" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_moodboard.png">
+  <img width="1270" height="720" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_moodboard.png">
 </p>
