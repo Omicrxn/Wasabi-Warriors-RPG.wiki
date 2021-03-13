@@ -91,7 +91,7 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 
 | Mechanic | Description |
 | :---: | :--- |
-| **Movement** | The player can move freely through the map / level areas where there is a walkable path and unlocked area. |
+| **Movement** | The player can move freely through the map / level areas whether there is a walkable path and it is an unlocked area. |
 | **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. |
 | **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) and abilities that allow the player to block attack abilities executed by the opponent. |
 | **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found in the map. |
