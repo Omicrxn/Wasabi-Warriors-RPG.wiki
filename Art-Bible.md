@@ -62,67 +62,6 @@ The game will be developed in a Japanese city between the years 2016-2019 with a
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | Business man |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | Villain | The main villian of this story and the most Erika's competitor in the past. He is responsible of the Erika's murder and has her safe box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. |
 
-
-
-
-**Erika**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemaleElder.png">
-</p>
-
-A kind and very compentent old woman who is the chef and owner of the best restaurant in the region. She is considered as a cuisine genius and her restaurant is famous, but she is most known for her incredibly popular "Dragon's breath", her original wasabi recipe.
-
-**Kurai Takada**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Villian.png">
-</p>
-
-The main villian of this story and the most Erika's competitor in the past. He is the responsible of the Erika's murder and has her safe box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it.
-
-**Man with kimono**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MaleTraditional.png">
-</p>
-
-**Office worker**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemaleOfficeWorker.png">
-</p>
-
-**Baker**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemaleBaker.png">
-</p>
-
-**Business man**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MaleBusinessMan.png">
-</p>
-
-**Punk**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MalePunk.png">
-</p>
-
-**Traffic cop**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MaleTrafficCop.png">
-</p>
-
-**Transuent**
-
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemaleTrendy.png">
-</p>
-
 ## Environments
 
 **Takada's building**
