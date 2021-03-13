@@ -59,22 +59,23 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 ## Characters
 ### Main Characters
 
-| Image | Name | Description | Goal |
+| Sprite| Name | Description | Goal |
 | :---: | :---: | :--- | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malecasual1.png) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleelder1.png) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletraditional1.png) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleofficeworker1.png) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemalebakerIdle1.png) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_officer_worker_walking.gif) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) |  |  |  |
 
 ### Non-player Characters (NPC)
-| Image | Overview |
+| Sprite| Overview |
 | :---: | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malepunk1.png) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaletrendy1.png) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletrafficcop1.png) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Youngbusinessman1.png) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Oldbusinessman1.png) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) |  |
 
 # Gameplay
 ## Core Game Pillars
