@@ -44,14 +44,26 @@ The game will be developed in a Japanese city between the years 2016-2019 with a
 </p>
 
 ## Characters
+| Sprite| Name | Description |
+| :---: | :---: | :--- |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | Kenzo | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | Erika | A kind and very competent old woman who is the chef and owner of the best restaurant in the region. She is considered a cuisine genius and her restaurant is famous, but she is most known for her incredibly popular "Dragon's breath", her original wasabi recipe. |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | Man with kimono |  | 
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_officer_worker_walking.gif) | Office worker  |  | 
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | Baker |  |  
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) | Dog |  |
 
-**Kenzo**
+### Non-player Characters (NPC)
+| Sprite| Name | Description |
+| :---: | :---: | :---|
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | Punk |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | Transuent |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | Traffic cop |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | Business man |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | Villain | The main villian of this story and the most Erika's competitor in the past. He is responsible of the Erika's murder and has her safe box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. |
 
-<p align="left">
-  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MainCharacter.png">
-</p>
 
-He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for the cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant of the region and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful with Erika and drives every day from Osaka to Otaru to work there.
+
 
 **Erika**
 
