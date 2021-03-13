@@ -55,7 +55,7 @@ Kenzo realizes that Takada has the safe box, but Erika hid the three keys and no
 
 It’s night when he gets there. He stands before it and talks to it, explains what happened and cries because he failed her. That’s when the tomb starts glowing and, to his surprise, a wildfire appears and lands on the tomb. 
 Somehow he recognizes it. It’s Erika! Or her soul or something. Kenzo is amazed but then, the wildfire speaks to him.
-(Here Erika’s ghost tells him that she gave each key to each head chef of each one of her restaurants and to go look for them before Takada finds them, because he probably suspects it. She tells him that she is proud of him and that he will be a good successor. Before leaving the cemetery, Erika gives Kenzo her own key to start his journey).
+(Here Erika’s ghost tells him that she gave each key to each of her previous apprentices who are head chefs of other restaurants now; and warns Kenzo to go look for them before Takada finds them, because he probably suspects it. She tells him that she is proud of him and that he will be a good successor. Before leaving the cemetery, Erika gives Kenzo her own key to start his journey).
 
 From here Kenzo visits Erika’s two other restaurants in order to get the keys. But Takada already suspects this and sends hitmen to threaten the chefs, so Kenzo has to fight them off. When he does, Kenzo explains what he discovered to the chef and they give him their key and join him for the rest of the adventure. In the second restaurant Kenzo manages to get a hitman to tell him where the safe box is. It’s in Takada’s building, in his office, on the highest floor.
 
@@ -64,23 +64,26 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 ## Characters
 ### Main Characters
 
-| Sprite | Name | Description | Goal |
-| :---: | :---: | :--- | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_officer_worker_walking.gif) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) |  |  |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) |  |  |  |
+| Sprite | Name | Description |
+| :---: | :---: | :--- |
+|  Kenzo | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
+| Erika | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | Former chef and owner of one of the best restaurants of the region. She is considered a cuisine genius for her secret "Dragon's Breath" recipe made with wasabi. |
+| Eiken | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. **Party Member** |
+| Rei | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. **Party Member** |
+
+### Enemies
+| Name | Sprite | Overview |
+| :---: | :---: | :--- |
+| **Kurai Takada** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | The main villian of this story and the biggest Erika's competitor. He is responsible of the Erika's murder and has her vault box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. He lives in the highest skyscraper of the city and is the final boss of the game. |
+| Bruiser | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | Common enemy bruiser paid by Takada that stole Erika's vault and killed her. |
+| Henchman | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | Enemy found in Takada's skyscraper that will challenge Kenzo to a combat. |
 
 ### Non-player Characters (NPC)
 | Sprite | Overview |
 | :---: | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) |  |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | NPC that will tell us where is the first restaurant (Eiken) after completing the first quest of the game (dialogue). |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third quest of the game (dialogue). |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif) | NPC that will offer us a Hachimaki after having a dialogue. |
 
 # Gameplay
 ## Core Game Pillars
@@ -100,7 +103,7 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | **Movement** | The player can move freely through the map / level areas whether there is a walkable path and it is an unlocked area. |
 | **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
 | **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
-| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found in the map. |
+| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found around the map. |
 | **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. |
 
 ## Controls
@@ -116,7 +119,7 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Z_Key_Dark.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/X_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
 ## Combat System
-TThe turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
+The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
 
 The turns will start by the first character (party member) of the player always; on the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
 Then, the rest of turns will be shifting between both sides of the battle and for the player the option to choose the party member to use at the time will be free, but for the enemy will be in order.
@@ -149,7 +152,7 @@ The items are a useful option to use before or into combat to boost some stats o
 
 | Item | Description | Stats |
 | :---: | :--- | :---: |
-| **Green Apple** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | This useful piece of fruit is often found in rural towns and very common. Restores some of the health points. | +10 HP |
+| **Green Apple** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | This useful piece of fruit is often found in rural towns and very common. Restores some health points. | +10 HP |
 | **Gold Nugget** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
 | **Small Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | Limited healing vial that restores a big amount of health. | +50 HP |
 | **Max Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | Full healing vial that restores all the character’s health points. | +MAX HP |
