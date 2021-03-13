@@ -89,13 +89,15 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 
 ## Controls
 
-| Key | Button | Action |
+| Action | Key | Button |
 | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/W_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Up.png) | **Move up** |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/S_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Down.png) | **Move down** |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/A_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Left.png) | **Move left** |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/D_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Right.png) | **Move right** |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_X.png) | **Select / Interact** |
+| **Move up** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/W_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Up.png) |
+| **Move down** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/S_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Down.png) |
+| **Move left** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/A_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Left.png) |
+| **Move right** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/D_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Right.png) |
+| **Select / Interact** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_A.png) |
+| **Return / Cancel** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Esc_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_B.png) |
+| **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
 ## Combat System & Basic AI
 
