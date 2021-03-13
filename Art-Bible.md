@@ -78,13 +78,13 @@ Building that owns Kurai Takada and where will be developed the final battle bet
 
 House located in the Osaka's suburbs and is where Kenzo has been living during lot of time.
 
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_house.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png)
 
 **City**
 
 This city is located in the Japanese region of Otaru and is where the the plot will be developed.
 
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_city.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png)
 
 **Restaurants**
 
@@ -93,6 +93,12 @@ Different restaurants that Kenzo will have to visit to get the differnt keys tha
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant.png)
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.gif)
+
+**Graveyard**
+
+Cemetery where Erika is resting in peace and appears her ghost to Kenzo to tell him the objective he will have to do.
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.gif)
 
 ## Items and effects
 
