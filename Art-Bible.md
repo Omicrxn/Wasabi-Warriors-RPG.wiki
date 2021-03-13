@@ -42,3 +42,19 @@ The game will be developed in a Japanese city between the years 2016-2019 with a
 <p align="center">
   <img width="1270" height="720" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_moodboard.png">
 </p>
+
+## Characters
+
+**Kenzo**
+
+<p align="left">
+  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/MainCharacter.png">
+</p>
+
+This character, named Kenzo, will be the protagonist of this story. He is a kitchen apprentice that has been working and learning from Erika, the owner of the best restaurant in the region.
+
+**Erika**
+
+<p align="left">
+  <img width="46" height="94" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemaleElder.png">
+</p>
