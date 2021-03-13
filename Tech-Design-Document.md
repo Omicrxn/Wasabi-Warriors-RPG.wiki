@@ -577,13 +577,9 @@ The game is expected to work in any computer with the minimum requirements defin
 
 ## Data Layout
 
-We will have all the game files inside the game folder. Inside the game folder there will be all the dlls and the data folder.
+Here you can find the folder layout that we will be using on our project. However, minimal changes could be made.
 
-Inside the data folder there will be assets, maps and save games.
-
-Assets will be distributed in textures and sounds. Textures in map textures and sprites. Sounds in fx and music.<br>
-In the map folder will be 2 more folders, one for map types and the other for the rooms (distributed in diferent pulls).<br>
-In the save game folder will be all the saved games.
+![Folder Layout](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Folder%20Structure.png)
 
 ## Data Sharing
 
