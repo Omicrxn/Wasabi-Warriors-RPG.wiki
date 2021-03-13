@@ -113,7 +113,7 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | **Move right** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/D_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_Dpad_Right.png) |
 | **Select / Interact** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_A.png) |
 | **Return / Cancel** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Esc_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_B.png) |
-| **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
+| **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Z_Key_Dark.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/X_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
 ## Combat System
 TThe turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
@@ -126,12 +126,12 @@ The two different options in combat are attacks and defenses, these are the two 
 
 | Ability | Type | Stats |
 | :---: | :---: | :---: |
-| Banana Throw | Attack | 15 DP |
-| Razor Leaf | Attack | 25 DP |
-| Toxic Mushroom | Attack | 20 DP |
-| Bread Shield | Defense | Reduces next attack suffered in -15 DP |
-| Orange Armor | Defense | Prevents from being attacked next turn. |
-| Protective Milk | Defense | Allows choosing a party member and restores 25 HP of it. |
+| Banana Throw  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 15 DP |
+| Razor Leaf  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 25 DP |
+| Toxic Mushroom  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 20 DP |
+| Bread Shield  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Reduces next attack suffered in -15 DP |
+| Orange Armor  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Prevents from being attacked next turn. |
+| Protective Milk  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Allows choosing a party member and restores 25 HP of it. |
 
 ### Enemy AI
 The enemy will be programmed to choose in each turn what mode to enter, if it’s attacking or defending, and moreover select to attack (if possible) the player party member that has the lowest HP. This system will consist in a balanced design of brain structure for our enemies.
@@ -149,13 +149,13 @@ The items are a useful option to use before or into combat to boost some stats o
 
 | Item | Description | Stats |
 | :---: | :--- | :---: |
-| **Green Apple** | This useful piece of fruit is often found in rural towns and very common. Restores some of the health points. | +10 HP |
-| **Gold Nugget** | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
-| **Small Healing** | Limited healing vial that restores a big amount of health. | +50 HP |
-| **Max Healing** | Full healing vial that restores all the character’s health points. | +MAX HP |
-| **Reviving Shot** | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
-| **Hachimaki** | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
-| **Vault Key** | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
+| **Green Apple** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | This useful piece of fruit is often found in rural towns and very common. Restores some of the health points. | +10 HP |
+| **Gold Nugget** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
+| **Small Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | Limited healing vial that restores a big amount of health. | +50 HP |
+| **Max Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | Full healing vial that restores all the character’s health points. | +MAX HP |
+| **Reviving Shot** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png) | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
+| **Hachimaki** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png) | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
+| **Vault Key** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png) | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
 
 ## Quests & Puzzles
 
