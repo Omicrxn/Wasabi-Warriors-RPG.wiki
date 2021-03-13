@@ -15,15 +15,20 @@
   * [Combat System]()
     * [Abilities]()
     * [Enemy AI]()
-  * [Core Game Loop]()
   * [Items]()
   * [Quests & Puzzles]()
 * [Level Design]()
   * [Maps]()
   * [Buildings]()
 
+
+***
+
+
 # Project Description
 Wasabi Warriors is a Role-Playing Game with a theme based into an urban japanese environment and a story about power and corruption. It is mainly played in top-down perspective combined with combat scenes and has different locations and areas to explore. The project aims to be a 30 minutes gameplay experience with a catching narrative to make the player experience a different journey.
+
+Mainly inspired and based on the Pokémon franchise RPG type of game with similar mechanics and experience.
 
 # Narrative Structure
 ## Storyline
@@ -46,11 +51,11 @@ He doesn’t have the keys, but he knows where the safe box is. Right there, in 
 Someone has stolen it. 
 That’s when Kenzo connects the dots. Who else could have been? It has to be Takada. Kurai Takada was Erika’s biggest competitor, the owner of a massive fast food chain that has been trying to get the Dragon’s Breath since forever. He has tried blackmail, threats and he even became violent towards Erika at some point. Now it is clear that Erika’s death was not an accident, but a homicide. 
 
-Kenzo realizes that Takada has the safe box, but Erika hid the keys and nobody knows where they are. What can he do? He knows that Takada can’t just open the safe box by force because of the risk of destroying the recipe, but with his resources he will certainly find the keys before him. Desperate and lost, he wanders to the cemetery where Erika’s tomb is. 
+Kenzo realizes that Takada has the safe box, but Erika hid the three keys and nobody knows where they are. What can he do? He knows that Takada can’t just open the safe box by force because of the risk of destroying the recipe, but with his resources he will certainly find the keys before him. Desperate and lost, he wanders to the cemetery where Erika’s tomb is. 
 
 It’s night when he gets there. He stands before it and talks to it, explains what happened and cries because he failed her. That’s when the tomb starts glowing and, to his surprise, a wildfire appears and lands on the tomb. 
 Somehow he recognizes it. It’s Erika! Or her soul or something. Kenzo is amazed but then, the wildfire speaks to him.
-(Here Erika’s ghost tells him that she gave each key to each head chef of each one of her restaurants and to go look for them before Takada finds them, because he probably suspects it. She tells him that she is proud of him and that he will be a good successor).
+(Here Erika’s ghost tells him that she gave each key to each head chef of each one of her restaurants and to go look for them before Takada finds them, because he probably suspects it. She tells him that she is proud of him and that he will be a good successor. Before leaving the cemetery, Erika gives Kenzo her own key to start his journey).
 
 From here Kenzo visits Erika’s two other restaurants in order to get the keys. But Takada already suspects this and sends hitmen to threaten the chefs, so Kenzo has to fight them off. When he does, Kenzo explains what he discovered to the chef and they give him their key and join him for the rest of the adventure. In the second restaurant Kenzo manages to get a hitman to tell him where the safe box is. It’s in Takada’s building, in his office, on the highest floor.
 
@@ -69,7 +74,7 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) |  |  |  |
 
 ### Non-player Characters (NPC)
-| Sprite| Overview |
+| Sprite | Overview |
 | :---: | :--- |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) |  |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) |  |
@@ -83,18 +88,18 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 * Exploration: the player should investigate into each area and dungeon to search for special and unique objects in order to advance in the story.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different abilities and items. The main quests are about collecting the keys mentioned in the storyline and reward the player with a new party member.
+* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline and reward the player with a new party member.
 
 * Social Interaction: cooperation between party members and what other non-playable characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
 ## Main Mechanics
-Wasabi Warriors has simple mechanics to experience a more accessible gameplay without losing depth in dynamics.
+Wasabi Warriors has simple mechanics to experience a more accessible gameplay without losing depth in dynamics. The main mechanics aimed to be implemented in the game are:
 
 | Mechanic | Description |
 | :---: | :--- |
 | **Movement** | The player can move freely through the map / level areas whether there is a walkable path and it is an unlocked area. |
-| **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. |
-| **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) and abilities that allow the player to block attack abilities executed by the opponent. |
+| **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
+| **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
 | **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found in the map. |
 | **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. |
 
@@ -111,13 +116,22 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
 ## Combat System
-The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
+TThe turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
 
 The turns will start by the first character (party member) of the player always; on the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
 Then, the rest of turns will be shifting between both sides of the battle and for the player the option to choose the party member to use at the time will be free, but for the enemy will be in order.
 
 ### Abilities
+The two different options in combat are attacks and defenses, these are the two types of abilities in Wasabi Warriors. Each of these abilities will just vary in their stats and may not be unique for a single character or party member.
 
+| Ability | Type | Stats |
+| :---: | :---: | :---: |
+| Banana Throw | Attack | 15 DP |
+| Razor Leaf | Attack | 25 DP |
+| Toxic Mushroom | Attack | 20 DP |
+| Bread Shield | Defense | Reduces next attack suffered in -15 DP |
+| Orange Armor | Defense | Prevents from being attacked next turn. |
+| Protective Milk | Defense | Allows choosing a party member and restores 25 HP of it. |
 
 ### Enemy AI
 The enemy will be programmed to choose in each turn what mode to enter, if it’s attacking or defending, and moreover select to attack (if possible) the player party member that has the lowest HP. This system will consist in a balanced design of brain structure for our enemies.
@@ -130,20 +144,18 @@ The modes of the enemy AI will be determined by a coefficient that correlates th
 
   **`If Coefficient is lower than 1 enters defensive mode.`**
 
-## Core Game Loop
-
-
 ## Items
 The items are a useful option to use before or into combat to boost some stats of any player party member, they can be found around the map in determined positions. This will be the list of items to found in Wasabi Warriors:
 
 | Item | Description | Stats |
 | :---: | :--- | :---: |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| **Green Apple** | This useful piece of fruit is often found in rural towns and very common. Restores some of the health points. | +10 HP |
+| **Gold Nugget** | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
+| **Small Healing** | Limited healing vial that restores a big amount of health. | +50 HP |
+| **Max Healing** | Full healing vial that restores all the character’s health points. | +MAX HP |
+| **Reviving Shot** | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
+| **Hachimaki** | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
+| **Vault Key** | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
 
 ## Quests & Puzzles
 
