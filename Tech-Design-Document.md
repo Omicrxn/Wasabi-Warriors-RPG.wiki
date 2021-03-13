@@ -86,6 +86,24 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | business_man | 32x32  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | villain | 32x32  | .png |
 
+### Items
+| Sprite | Name | Size | Format |
+| :---: | :---: | :---: | :---: |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | apple| 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | sword | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png) | banana | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | big_vial | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | small_vial | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png) | bread | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | gold | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png) | headband | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png) | key| 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | leaf | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | milk | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | mushroom | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | honey | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png) | revive| 16x16  | .png |
+
 ### Scenes & maps
 *All the map images are a preview example from the assets, the final maps will have changes
 | Preview | Scene | Size | Format |
