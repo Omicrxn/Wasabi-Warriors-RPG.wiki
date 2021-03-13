@@ -18,12 +18,8 @@
   * [Items]()
   * [Quests & Puzzles]()
 * [Level Design]()
-  * [Maps]()
-  * [Buildings]()
-
 
 ***
-
 
 # Project Description
 Wasabi Warriors is a Role-Playing Game with a theme based into an urban japanese environment and a story about power and corruption. It is mainly played in top-down perspective combined with combat scenes and has different locations and areas to explore. The project aims to be a 30 minutes gameplay experience with a catching narrative to make the player experience a different journey.
@@ -64,9 +60,9 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 ## Characters
 ### Main Characters
 
-| Sprite | Name | Description |
+| Name | Sprite | Description |
 | :---: | :---: | :--- |
-|  Kenzo | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
+| Kenzo | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
 | Erika | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | Former chef and owner of one of the best restaurants of the region. She is considered a cuisine genius for her secret "Dragon's Breath" recipe made with wasabi. |
 | Eiken | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. **Party Member** |
 | Rei | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. **Party Member** |
@@ -81,8 +77,8 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 ### Non-player Characters (NPC)
 | Sprite | Overview |
 | :---: | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | NPC that will tell us where is the first restaurant (Eiken) after completing the first quest of the game (dialogue). |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third quest of the game (dialogue). |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | NPC that will tell us where is the first restaurant (Eiken) after completing the first optional quest of the game (dialogue). |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third optional quest of the game (dialogue). |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif) | NPC that will offer us a Hachimaki after having a dialogue. |
 
 # Gameplay
@@ -164,8 +160,4 @@ The items are a useful option to use before or into combat to boost some stats o
 
 
 # Level Design
-## Maps
-
-
-## Buildings
 
