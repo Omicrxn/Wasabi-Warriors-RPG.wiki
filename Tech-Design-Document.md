@@ -587,11 +587,11 @@ In the save game folder will be all the saved games.
 
 ## Data Sharing
 
-The system used to share data will be described here, including a list of the programs needed. Also, a description of the delivery method.
+The data will be shared using mainly GitHub for everything project-related and Google drive for team internal management.
 
 ### Build delivery method.
 
-We will be using AppVeyor to draft a new release on every commit in the Development branch, as the commits in the Development branch will always be a new feature implemented, we will have a release for every feature implemented.
+We will use Circle CI as our Continuous Integration and Continuous Delivery platform. All our buiilds will appear on the release section on github as well as on our Github Pages.
 
 # Version list
 
