@@ -7,12 +7,14 @@
     * [In-game Plot]()
   * [Characters]()
     * [Main Characters]()
-    * [Non-player Characters]()
+    * [Non-player Characters (NPC)]()
 * [Gameplay]()
   * [Core Game Pillars]()
   * [Main Mechanics]()
   * [Controls]()
-  * [Combat System & Basic AI]()
+  * [Combat System]()
+    * [Abilities]()
+    * [Enemy AI]()
   * [Core Game Loop]()
   * [Items]()
   * [Quests & Puzzles]()
@@ -59,20 +61,20 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 | Image | Name | Description | Goal |
 | :---: | :---: | :--- | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malecasual1.png) | ? | ? | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleelder1.png) | ? | ? | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletraditional1.png) | ? | ? | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleofficeworker1.png) | ? | ? | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemalebakerIdle1.png) | ? | ? | ? |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malecasual1.png) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleelder1.png) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletraditional1.png) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaleofficeworker1.png) |  |  |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/FemalebakerIdle1.png) |  |  |  |
 
 ### Non-player Characters (NPC)
 | Image | Overview |
 | :---: | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malepunk1.png) | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaletrendy1.png) | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletrafficcop1.png) | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Youngbusinessman1.png) | ? |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Oldbusinessman1.png) | ? |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Malepunk1.png) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Femaletrendy1.png) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Maletrafficcop1.png) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Youngbusinessman1.png) |  |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/Oldbusinessman1.png) |  |
 
 # Gameplay
 ## Core Game Pillars
@@ -80,12 +82,20 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 * Exploration: the player should investigate into each area and dungeon to search for special and unique objects in order to advance in the story.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different abilities and items.
+* Quests & Progression: the player will have different challenges to complete in order to upgrade different abilities and items. The main quests are about collecting the keys mentioned in the storyline and reward the player with a new party member.
 
 * Social Interaction: cooperation between party members and what other non-playable characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
 ## Main Mechanics
+Wasabi Warriors has simple mechanics to experience a more accessible gameplay without losing depth in dynamics.
 
+| Mechanic | Description |
+| :---: | :--- |
+| **Movement** | The player can move freely through the map / level areas where there is a walkable path and unlocked area. |
+| **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. |
+| **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) and abilities that allow the player to block attack abilities executed by the opponent. |
+| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found in the map. |
+| **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. |
 
 ## Controls
 
@@ -99,14 +109,40 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 | **Return / Cancel** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Esc_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_B.png) |
 | **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/E_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
-## Combat System & Basic AI
+## Combat System
+The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
 
+The turns will start by the first character (party member) of the player always; on the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
+Then, the rest of turns will be shifting between both sides of the battle and for the player the option to choose the party member to use at the time will be free, but for the enemy will be in order.
+
+### Abilities
+
+
+### Enemy AI
+The enemy will be programmed to choose in each turn what mode to enter, if it’s attacking or defending, and moreover select to attack (if possible) the player party member that has the lowest HP. This system will consist in a balanced design of brain structure for our enemies.
+
+The modes of the enemy AI will be determined by a coefficient that correlates the current enemy’s health and the player’s member selected (with the lowest HP) health in this formula:
+
+**`Coefficient = Enemy’s HP / Player’s HP`**
+
+  **`If Coefficient is equal or bigger than 1 enters attack mode.`**
+
+  **`If Coefficient is lower than 1 enters defensive mode.`**
 
 ## Core Game Loop
 
 
 ## Items
+The items are a useful option to use before or into combat to boost some stats of any player party member, they can be found around the map in determined positions. This will be the list of items to found in Wasabi Warriors:
 
+| Item | Description | Stats |
+| :---: | :--- | :---: |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 ## Quests & Puzzles
 
