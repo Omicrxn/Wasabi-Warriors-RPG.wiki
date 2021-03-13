@@ -68,10 +68,33 @@ The technical risks of a game are all the difficulties and complications that th
 - Codec: H.265/HVEC
 ## Characters
 
-Sprite | Name | Size | Format
---- | :---: | --- | ---
-![Maleyouthwalkingeast](https://user-images.githubusercontent.com/46872250/111030371-25911c00-8402-11eb-8a59-68aec4694c5a.gif)| Kenzo | 32x32 | .png
-# Code Style Guidelines
+| Sprite | Name | Size | Format |
+| :---: | :---: | :---: | :---: |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | kenzo | 32x32 | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | erika | 32x32 | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | kimono_man | 32x32 | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_officer_worker_walking.gif) | office_worker | 32x32 | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | baker | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) | dog | 32x32  | .png |
+
+### Non-player Characters (NPC) & enemies
+| Sprite | Name | Size | Format |
+| :---: | :---: | :---: | :---: |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | punk | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | transuent | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | cop | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | business_man | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | villain | 32x32  | .png |
+
+### Scenes
+*All the images are a preview example from the assets, the final maps will have changes
+| Preview | Scene | Size | Format |
+| :---: | :---: | :---: | :---: |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/MAINMENU.png) | Menu | 1280x720px  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/batcat_logo.png) | LogoScreen | 1280x720px  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png) | Dontonbori| 60x70 tiles  | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | BossRoom | 11x12 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_2.png) | Office| 15x18 tiles | .xml |
 
 ## Just-a-Glance Guideline
 
