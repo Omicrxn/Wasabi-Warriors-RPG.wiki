@@ -89,7 +89,7 @@ The technical risks of a game are all the difficulties and complications that th
 ### Items
 | Sprite | Name | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | apple| 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | apple | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | sword | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png) | banana | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | big_vial | 16x16  | .png |
@@ -101,7 +101,7 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | leaf | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | milk | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | mushroom | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | honey | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | orange armor| 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png) | revive| 16x16  | .png |
 
 ### Scenes & maps
