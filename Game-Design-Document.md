@@ -59,7 +59,7 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 ## Characters
 ### Main Characters
 
-| Sprite| Name | Description | Goal |
+| Sprite | Name | Description | Goal |
 | :---: | :---: | :--- | :--- |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) |  |  |  |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) |  |  |  |
