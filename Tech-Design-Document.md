@@ -57,6 +57,20 @@ The technical risks of a game are all the difficulties and complications that th
 - Task management: HacknPlan.
 - Project sharing and management: GitHub Desktop.
 
+# Assets
+## General asset specifications
+### Sprites
+- Format: .png
+- Size: 32x32 (there can be exceptions which will be specified on the complete asset list below)
+### Videos
+- Format: .mp4
+- Resolution: 1280×720
+- Codec: H.265/HVEC
+## Characters
+
+Sprite | Name | Size | Format
+--- | :---: | --- | ---
+![Maleyouthwalkingeast](https://user-images.githubusercontent.com/46872250/111030371-25911c00-8402-11eb-8a59-68aec4694c5a.gif)| Kenzo | 32x32 | .png
 # Code Style Guidelines
 
 ## Just-a-Glance Guideline
