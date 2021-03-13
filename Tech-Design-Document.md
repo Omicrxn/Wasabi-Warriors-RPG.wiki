@@ -86,8 +86,8 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | business_man | 32x32  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | villain | 32x32  | .png |
 
-### Scenes
-*All the images are a preview example from the assets, the final maps will have changes
+### Scenes & maps
+*All the map images are a preview example from the assets, the final maps will have changes
 | Preview | Scene | Size | Format |
 | :---: | :---: | :---: | :---: |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/MAINMENU.png) | Menu | 1280x720px  | .png |
@@ -95,7 +95,9 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png) | Dontonbori| 60x70 tiles  | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | BossRoom | 11x12 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_2.png) | Office| 15x18 tiles | .xml |
-
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant.png) | Bakery | 18x11 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.png) | Restaurant | 18x11 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png) | Suburbs | 24x22 tiles | .xml |
 ## Just-a-Glance Guideline
 
 This table lists some main coding conventions rules the team will follow when developing the project.<br>
