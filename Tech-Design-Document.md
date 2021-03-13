@@ -490,18 +490,18 @@ Map types:
 
 # UML (Code Organization Overview)
 
-The following UML provides an overview of the structure of the code. However, the UML, such as the rest of this document, is expected to evolve. Later in the development, we will extend it with specific class UMLs - one for the EntityFactory and one for the Gui.<br><br>
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/TDD/general_UML.png)
-<I>General UML for the game</I>
+The following UML provides an overview of the structure of the code. However, the UML, such as the rest of this document, is expected to evolve. Later in the development.<br><br>
+![UML](https://user-images.githubusercontent.com/46872250/111029666-29bb3a80-83fe-11eb-955d-103326db4570.png)
+<I>Simple UML for the Game</I>
 
 # Branch Workflow
 
-As we are a small team with few members, we are going to work all in the same branch ('main'), this way we avoid unnecessary and overwhelming structures, because at the end the conflicts we will have will be minimal.
+As we are a small team with few members, we are going to work all in the same branch ('main'), this way we avoid unnecessary and overwhelming structures because in the end the conflicts we will have will be minimal.
 
 # Code Reviews
 The main goal of code reviews is that the quality of the code is improving over time. When reviewing a code, while it assures that everything is correct, it also helps to understand the code better. In this section, the conventions (or programs) that the team uses to review code are described.
 
-As we are a small team, we do not plan to use any external tool to make code reviews, because we will comment any problem or issue directly among each other. Although that, in case we don't have time to meet each other to comment anything, we will use **Review Assistant**, a code review tool for Visual Studio. This code review tool allows you to create review requests and respond to them without leaving Visual Studio.
+As we are a small team, we do not plan to use any external tool to make code reviews, because we will comment on any problem or issue directly among each other. Although that, in case we don't have time to meet each other to comment on anything, we will use **Review Assistant**, a code review tool for Visual Studio. This code review tool allows you to create review requests and respond to them without leaving Visual Studio.
 
 # Performance Budgets
 As with money, a game also has performance limitations. These can go from hardware limitation to software. This performance budget is not perfect, since it can change as the game progresses. Its purpose is to give the developers a general idea of how the game may look/be like at the end of the production. It also helps to get a realistic expectation of the final result.
