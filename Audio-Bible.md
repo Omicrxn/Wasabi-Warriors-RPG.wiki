@@ -1,7 +1,12 @@
 ## BASIC INFORMATION
 
-**Description:** (basic idea of what the game is about)
+**Description:**
 
+The story of our characters is developed in an urban environment in Japan, focused in the region of Otaru. Otaru is known for its prosperous cities and work opportunities, but inequality among people is always present; suburbs and worker districts are all around each city.
+
+Kenzo is the protagonist character of the story, a kitchen apprentice that has been working and learning from Erika, a kind and very competent old woman, who is the chef and owner of the best restaurant in the region. She is considered a cuisine genius and her restaurant is famous, but she is mostly known for her incredibly popular “Dragon’s breath”, her original wasabi recipe, which nobody (not even her second in kitchen) knows.
+
+Erika took Kenzo in when he had no resources, just a teenage boy with a passion for cooking, and Kenzo will eternally be grateful for it. He and Erika grew a bond, and since she was thinking about retiring soon, she has been training Kenzo to take over, and eventually she will give him the Dragon’s Breath recipe.
 
 **Genre:** RPG
 
