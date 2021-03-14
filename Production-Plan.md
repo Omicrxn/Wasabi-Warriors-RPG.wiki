@@ -97,7 +97,7 @@ A graphic display of the different sprints along with weekly milestones for the 
 * Milestone for June 2:
   * Everything finished, last revision before the due date.
 
-<br><br><br>
+<br><br>
 # RECORD OF MEETINGS
 A summary of topics discussed in every meeting
 <br><br>
@@ -124,7 +124,7 @@ __Third Meeting__
 * Item review.
 
 
-<br><br><br>
+<br><br>
 
 # RISK AND CONTINGENCY LIST
 A summary of topics or specific parts of the process that the team needs to pay special attention to because of the risk they suppose.
