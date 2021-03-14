@@ -17,9 +17,9 @@ The target audience for this game is to everyone.
 |----|----|
 | Product Owner|[Alejandro Ávila](https://github.com/Omicrxn)|
 |Project Manager|[Alejandro Ávila](https://github.com/Omicrxn)|
-|Game Design|[Carles López](https://github.com/carlesli), María Calle, [Yeray Tarifa](https://github.com/yeraytm)|
+|Game Design|[Carles López](https://github.com/carlesli), [María Calle](https://github.com/mav006), [Yeray Tarifa](https://github.com/yeraytm)|
 |Game programming|[Ali Hassan](https://github.com/FeroXx07), [Bosco Barber](https://github.com/boscobarberesbert), [Yeray Tarifa](https://github.com/yeraytm)|
-|Game art|María Calle, [Carles López](https://github.com/carlesli)|
+|Game art|[María Calle](https://github.com/mav006), [Carles López](https://github.com/carlesli)|
 
 Quality Assurance:
 
