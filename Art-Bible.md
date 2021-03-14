@@ -79,11 +79,32 @@ House located in the Osaka's suburbs and is where Kenzo has been living during l
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png)
 
+**Top city**
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
+
 **City**
 
 This city is located in the Japanese region of Otaru and is where the the plot will be developed.
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png)
+
+
+**Osaka**
+
+The city where kenzo grew up and has lived all his life.
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.gif)
+
+**Kanagawa**
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.gif)
+
+**Village**
+
+Village near Kenzo's house where there is Eiken's restaurant.
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/city.png)
 
 **Restaurants**
 
