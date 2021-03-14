@@ -26,4 +26,7 @@ The severity needs to follow the following style:
 |![image](https://user-images.githubusercontent.com/46872250/111066782-17560500-84c1-11eb-8cfc-649fe51d7275.png)| #CFD3D7 | Duplicate |
 |![image](https://user-images.githubusercontent.com/46872250/111066692-a7e01580-84c0-11eb-9d11-1f719d4eae82.png) | #A2EEEF | enhancement |
 |![image](https://user-images.githubusercontent.com/46872250/111066748-ed044780-84c0-11eb-853a-97f6efcc3d51.png) | #7057FF | Good first issue |
-|![image](https://user-images.githubusercontent.com/46872250/111066824-4ff5de80-84c1-11eb-8e10-79dea5e6312a.png) | #008672 | Good first issue |
+|![image](https://user-images.githubusercontent.com/46872250/111066824-4ff5de80-84c1-11eb-8e10-79dea5e6312a.png) | #008672 | Help wanted |
+|![image](https://user-images.githubusercontent.com/46872250/111066937-e9bd8b80-84c1-11eb-9c97-239c2ae1f53c.png) | #E4E669 | Invalid |
+|![image](https://user-images.githubusercontent.com/46872250/111066981-238e9200-84c2-11eb-99c5-427f880b43c3.png) | #D876E3 | Question |
+|![image](https://user-images.githubusercontent.com/46872250/111067004-41f48d80-84c2-11eb-978e-de8305cd4c36.png) | #FFFFFF | Wontfix |
