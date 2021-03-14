@@ -102,6 +102,16 @@ Cemetery where Erika is resting in peace and appears her ghost to Kenzo to tell 
 
 ## Items and effects
 
+| Item | Description |
+| :---: | :--- |
+| **Green Apple** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | This useful piece of fruit is often found in rural towns and very common. Restores some health points. |
+| **Gold Nugget** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. |
+| **Small Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | Limited healing vial that restores a big amount of health. |
+| **Max Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | Full healing vial that restores all the character’s health points. |
+| **Reviving Shot** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png) | Allows the player to revive a fallen character with half of its health points. |
+| **Hachimaki** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png) | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  |
+| **Vault Key** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png) | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. |
+
 ## Camera
 
 **General behaviour**
