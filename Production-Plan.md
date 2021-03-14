@@ -1,4 +1,3 @@
-### Production plan
 # Index
 
 * [Project Description](#Project-Description)
