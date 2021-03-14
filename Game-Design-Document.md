@@ -8,7 +8,7 @@
   * [Characters](#Characters)
     * [Main Characters](#Main-Characters)
     * [Enemies](#Enemies)
-    * [Non-player Characters](#Non-player-Characters)
+    * [Non-player Characters (NPC)](#non-player-characters-npc)
 * [Gameplay](#Gameplay)
   * [Core Game Pillars](#Core-Game-Pillars)
   * [Main Mechanics](#Main-Mechanics)
