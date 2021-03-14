@@ -14,10 +14,10 @@ We wanted a process that followed the following guidelines 1. Planning, 2. Analy
 - Verification: In this process, our Lead will do a final check so that everything works as expected.
 
 # Bug Hunting
-We will find bugs and problems in multiple ways. The first one and more common will be by GitHub issues. In there our users and players will post the issues they encounter during the playtesting sessions and once the gold is released. Next, we will be checking through the whole process for bugs and problems. Those will be listed internally in trello checklist. Finally the last way to find bugs will be by checking that all functions needed for the sprints work correctly. Every sprint we will check the needed functinoalities and milestones and if any of them doesn't work as expected we will put them into the issues section of our QA Workflow.
+We will find bugs and problems in multiple ways. The first one and more common will be by GitHub issues. In there, our users and players will post the issues they encounter during the playtesting sessions and once the gold is released. Next, we will be checking through the whole process for bugs and problems. Those will be listed internally in the Trello checklist. Finally, the last way to find bugs will be by checking that all functions needed for the sprints work correctly. Every sprint we will check the needed functionalities and milestones and if any of them doesn't work as expected we will put them into the issues section of our QA Workflow.
 
 # QA Stylesheet
-Our bug reports will follow the GitHub issue format where we will include a short description of the problem, the steps required to reproduce it if possible and the bug severity. Any additional information such as possible solution or ideas or more detailed description will be encouraged but not necessary since it is not always available.
+Our bug reports will follow the GitHub issue format where we will include a short description of the problem, the steps required to reproduce it if possible, and the bug severity. Any additional information such as possible solutions or ideas or more detailed descriptions will be encouraged but not necessary since it is not always available.
 The severity needs to follow the following style:
 | Image| Color hex | Text | Use Case |
 | :---: | :---: | :---: | :---: |
@@ -30,3 +30,5 @@ The severity needs to follow the following style:
 |![image](https://user-images.githubusercontent.com/46872250/111066937-e9bd8b80-84c1-11eb-9c97-239c2ae1f53c.png) | #E4E669 | Invalid | Invalid issue. |
 |![image](https://user-images.githubusercontent.com/46872250/111066981-238e9200-84c2-11eb-99c5-427f880b43c3.png) | #D876E3 | Question | Mark issue as a question instead of a problem or bug. |
 |![image](https://user-images.githubusercontent.com/46872250/111067004-41f48d80-84c2-11eb-978e-de8305cd4c36.png) | #FFFFFF | Wontfix | Label the issue as not planned to fix.|
+# Playtesting
+Most of the issues will be found via playtesting. We will do two types of playtesting: the first one internally with our QA testers and the second one with playtesters and real users. We will do playtesting and usability and heuristic evaluations .
