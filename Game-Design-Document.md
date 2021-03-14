@@ -20,7 +20,6 @@
     * [Enemy AI](#Enemy-AI)
   * [Items](#Items)
   * [Quests](#Quests)
-    * [Main Quests](#Main-Quests)
 * [Level Design](#Level-Design)
     * [Maps](#Maps)
       * [Kenzo's House](#Kenzos-House)
@@ -100,11 +99,11 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_pillars.png)
 
-* Turn-based Combat: the player will face different enemies in battles developed in turns, each player of the player's party system or enemy will have one opportunity to attack or defend per turn. In combat, the player will be able to use different abilities and boost them with items.
+* Turn-based Combat: the player will face different enemies in battles(#Combat-System) developed in turns, each player of the player's party or enemy will have one opportunity to attack or defend per turn. In combat, the player will be able to use different [abilities](#abilities) and boost them with [items](#items).
 
 * Exploration: the player should investigate each area and dungeon to search for common items and special and unique objects in order to advance in the story.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge the player's skill while solving the three different puzzles of the dungeon.
+* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The quests(#Quests) are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge the player's skill while solving the three different puzzles of the dungeon.
 
 * Social Interaction: cooperation between party members and what other non-player characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
@@ -117,7 +116,7 @@ Wasabi Warriors has simple mechanics to experience more accessible gameplay with
 | **Combat Attack** | The [combat System](#Combat-System) implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
 | **Combat Defense** | The [combat System](#Combat-System) implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
 | **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or [items](#Items) needed for the combats that can be found around the map. |
-| **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. Each party member is obtained by completing [main quests](#Main-Quests).
+| **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. Each party member is obtained by completing [quests](#Quests).
 
 ## Core Game Loop
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/core_game_loop.png)
@@ -179,16 +178,21 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Max Healing** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png"> </p> | Full healing vial that restores all the character’s health points. | +MAX HP |
 | **Reviving Shot** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png"> </p> | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
 | **Hachimaki** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png"> </p> | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
-| **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. Obtained through [quests](#Main-Quests). | NaN |
+| **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. Obtained through [quests](#Quests). | NaN |
 
 ## Quests
-Wasabi Warriors has four main quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, and some of them will have NPC’s dialogues in order to help the player to find some of the buildings.
+Wasabi Warriors has four quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, as well as second and third keys. Some of the quests will have NPC’s dialogues in order to help the player to find some of the buildings.
 
-### Main Quests
-1. Visit the cemetery to pay respects for Erika interacting with her tomb.
-2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.
-3. Find the second key in Rei’s restaurant with the help of Eiken.
-4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.
+This are the 4 quests that the player must achieve:
+
+**1. Visit the cemetery to pay respects for Erika interacting with her tomb.**
+<br><br>
+**2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.**
+<br><br>
+**3. Find the second key in Rei’s restaurant with the help of Eiken.**
+<br><br>
+**4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.**
+<br><br>
 
 # Level Design
 
@@ -198,7 +202,7 @@ This location is where the starting point and respawn of the game is found.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
 ### Cemetery
-Here we can find our [main quest 1](#Main-Quests).
+Here we can find our [quest 1](#Quests).
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
 
 ### Village
@@ -206,14 +210,14 @@ This village is where our player's journey to find the keys start.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
 ### Eiken's Restaurant
-Here we can find our [main quest 2](#Main-Quests) along with the first party member (Eiken) to help us and first vault key.
+Here we can find our [quest 2](#Quests) along with the first party member (Eiken) to help us and first vault key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
 ### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
 ### Rei's Restaurant
-Here we can find our [main quest 3](#Main-Quests) and party member. This location is where Kenzo finds the third and last key.
+Here we can find our [quest 3](#Quests) and party member. This location is where Kenzo finds the third and last key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
 ### City
