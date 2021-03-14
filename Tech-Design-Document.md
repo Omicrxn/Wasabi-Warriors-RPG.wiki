@@ -5,25 +5,26 @@
 
 # Main Index
 
-* [Introduction]()
-* [Technical goals]()
+* [Introduction](#Introduction)
+* [Technical Goals](#TechnicalGoals)
+* [Technical Risks and Alternatives](#TechnicalRisksandAlternatives)
+* [External Tools to Develop](#ExternalToolstoDevelop)
+* [Assets](#Assets)
 * [Target Platform]()
-* [External Tools to develop]()
-* [Branching]()
-* [Code Style Guidelines]()
-    * [1. Naming Conventions]()
-    * [2. Variables]()
-    * [3. Loops]()
-    * [4. Conditionals]()
-    * [5. Classes and structs]()
-    * [XML]()
-* [UML]()
-* [Target hardware]()
-* [Performance budged]()
-* [Data Layout]()
-* [Version list]()
-* [External libraries]()
-* [Build delivery method]()
+* [Code Style Guidelines](#CodeStyleGuidelines)
+    * [1. Naming Conventions](##NamingConventions)
+    * [2. Variables](##Variables)
+    * [3. Loops](##Loops)
+    * [4. Conditionals](##Conditionals)
+    * [5. Classes and structs](##Classesandstructs)
+    * [XML](##XML)
+* [UML (Code Organization Overview)](#CodeOrganizationOverview)
+* [Branch Workflow](#BranchWorkflow)
+* [Performance Budgets](#PerformanceBudgets)
+* [Hardware and Software Requirements](#HardwareandSoftwareRequirements)
+* [Data Organization](#DataOrganization)
+* [Version List](#VersionList)
+* [External libraries](#ExternalLibraries)
 
 # Introduction
 
@@ -35,7 +36,7 @@ It is important to create a TDD at the beginning of the development process so t
 
 The game is developed unique and exclusively for PC. The project will be developed using C++ and SDL.
 
-# Technical goals
+# Technical Goals
 
 An idea on what are the goals of the game. If there are any innovative technical aspect that has never been done before or if there is an experimental mechanic, they will be explained at this section.
 
@@ -121,6 +122,8 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard_dungeon.png) | GraveyardDungeon | 60x70 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.png) | Osaka | 34x18 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/city.png) | StandardCity| 24x22 tiles | .xml |
+
+# Code Style Guidelines
 
 ## Just-a-Glance Guideline
 
@@ -605,9 +608,9 @@ The data will be shared using mainly GitHub for everything project-related and G
 
 ### Build delivery method.
 
-We will use Circle CI as our Continuous Integration and Continuous Delivery platform. All our buiilds will appear on the release section on github as well as on our Github Pages.
+We will use Circle CI as our Continuous Integration and Continuous Delivery platform. All our buiilds will appear on the release section on github as well as on our GitHub Pages.
 
-# Version list
+# Version List
 
 ### Concept Discovery
 
