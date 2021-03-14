@@ -172,7 +172,7 @@ Puzzles will be in the dungeon, which is Takada's skyscraper.
 * In the first floor of Takada's skyscraper, find the henchmen that has the key to the lift.
 1. Defeat all henchmen, including the one in the office, who whill drop the key to the elvator (1)
 <br><br>
-<p align="center"> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png"> </p>
+<p> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png"> </p>
 <br><br>
 
 * (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
@@ -180,7 +180,7 @@ Puzzles will be in the dungeon, which is Takada's skyscraper.
 2. Go to the computer that controls the elevator.
 3. Turn the elevator on again.
 <br><br>
-<p align="center"> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png"> </p>
+<p> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png"> </p>
 <br><br>
 
 * Open the door to the balcony, where the safe box is.
@@ -188,7 +188,7 @@ Puzzles will be in the dungeon, which is Takada's skyscraper.
 2. Pay attention to the color sequence.
 3. Repeat the sequence to unlock the balcony door in the console that will appear there.
 <br><br>
-<p align="center"> <img width="1014" height="1042" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png"> </p>
+<p> <img width="1014" height="1042" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png"> </p>
 <br><br>
 
 # Level Design
