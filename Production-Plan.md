@@ -1,6 +1,5 @@
 # Index
-***
-* [Ca](#Project-Description)
+* [Calendar](#Project-Description)
 * [Narrative Structure](#Narrative-Structure)
   * [Storyline](#Storyline)
     * [Introduction](#Introduction)
@@ -22,6 +21,7 @@
 * [Level Design](#Level-Design)
     * [Maps](#Maps)
     * [Puzzles](#Puzzles)
+***
 
 # CALENDAR
 A graphic display of the different sprints along with weekly milestones for the team to follow.
