@@ -40,11 +40,13 @@ Bat Cat Studios is a game development team based in Barcelona which team members
 
 ![Bat Cat Studios](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png)
 
-# Index
+# Main Index
 
-* [Home](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Home)
-* [Art Bible](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Art-Bible)
+* [Welcome Page](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki)
 * [Game Design Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Game-Design-Document)
-* [Game User Interface Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Game-User-Interface-Document)
-* [Production Plan](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Production-Plan)
 * [Tech Design Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Tech-Design-Document)
+* [Production Plan](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Production-Plan)
+* [Game User Interface Design Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Game-User-Interface-Design-Document)
+* [Art Bible](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Art-Bible)
+* [Audio Bible](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Audio-Bible)
+* [QA Workflow](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/QA-Workflow)
