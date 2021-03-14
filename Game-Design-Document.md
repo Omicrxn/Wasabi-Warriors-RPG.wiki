@@ -1,6 +1,6 @@
 # Main Index
 
-* [Project Description]()
+* [Project Description](#Project-Description)
 * [Narrative Structure]()
   * [Storyline]()
     * [Introduction]()
