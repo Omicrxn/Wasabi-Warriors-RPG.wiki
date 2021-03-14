@@ -643,7 +643,7 @@ Here you can find the folder layout that we will be using on our project. Howeve
 
 The data will be shared using mainly GitHub for everything project-related and Google drive for team internal management.
 
-### Build delivery method.
+### Build Delivery Method
 
 We will use Circle CI as our Continuous Integration and Continuous Delivery platform. All our buiilds will appear on the release section on github as well as on our GitHub Pages.
 
