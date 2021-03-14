@@ -18,12 +18,12 @@ This project was created for the Project II subject in the Bachelor's degree in 
 
 **Graphic style**
 
-The art of this game, including characters and scenarios will be drawn in 2D using the technique known as "pixel art" with a cartoon style, more similar to anime. The shapes of the sprites will be
-16x16 pixels and the camera used in game will be top-down view, which is used in many RPGs.
+The art of this game, including characters and scenarios, will be drawn in 2D using the technique known as "pixel art" with a cartoon style, more similar to anime. The shapes of the sprites will be
+32x32 or in specific sprites 16x16 pixels and the camera used in-game will be a top-down view, which is used in many RPGs.
 
 **Main themes**
 
-The game will be developed in a Japanese city between the years 2016-2019 with an atmosphere that mixes mystery and dayli routine.
+The game will be developed in a Japanese city between the years 2016-2019 with an atmosphere that mixes mystery and daily routine.
 
 ## References
 
