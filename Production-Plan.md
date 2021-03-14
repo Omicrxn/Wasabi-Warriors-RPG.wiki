@@ -17,7 +17,7 @@
   * [Items](#Items)
   * [Quests](#Quests)
     * [Main Quests](#Main-Quests)
-* [Level Design](#Level-Design)
+* [Risk and contingency list](#Risk-and-contingency-list)
     * [Maps](#Maps)
     * [Puzzles](#Puzzles)
 ***
