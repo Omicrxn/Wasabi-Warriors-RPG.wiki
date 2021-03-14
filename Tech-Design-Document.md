@@ -433,7 +433,7 @@ if (isHit) {}
 else if (!isHit) {}
 ```
 
-## 5. Classes and structs
+## 5. Classes and Structs
 Use a struct when the class is essentially a data structure.
 
 - Class elements must be written in this order
