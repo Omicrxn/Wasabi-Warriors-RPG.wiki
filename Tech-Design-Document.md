@@ -748,5 +748,3 @@ We will use Circle CI as our Continuous Integration and Continuous Delivery plat
 # External Libraries 
 
 We will be using STL and SDL libraries, and also Optick for profiling. If during the development process we need add any other external library, it will be added here.
-
-<p align="left"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible">< Previous</a><span align="right"><a a href=""> </a><span align="right"><a a href="">|</a><span align="right"><a a href=""> </a><span align="right"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan">Next ></a></span></p>
