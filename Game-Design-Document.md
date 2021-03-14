@@ -181,7 +181,7 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. Obtained through [quests](#Quests). | NaN |
 
 ## Quests
-Wasabi Warriors has four quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, as well as second and third **vault keys**. Some of the quests will have NPC’s dialogues in order to help the player to find some of the buildings.
+Wasabi Warriors has four quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, as well as second and third [vault keys](#Items). Some of the quests will have NPC’s dialogues in order to help the player to find some of the buildings.
 
 This are the 4 quests that the player must achieve:
 
@@ -202,7 +202,7 @@ This location is where the starting point and respawn of the game is found.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
 ### Cemetery
-Here we can find our [quest 1](#Quests).
+Here we can find our [Quest 1](#Quests).
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
 
 ### Village
@@ -210,14 +210,14 @@ This village is where our player's journey to find the keys start.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
 ### Eiken's Restaurant
-Here we can find our [quest 2](#Quests) along with the first party member (Eiken) to help us and first vault key.
+Here we can find our [Quest 2](#Quests) along with the first party member (Eiken) to help us and first vault key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
 ### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
 ### Rei's Restaurant
-Here we can find our [quest 3](#Quests) and party member. This location is where Kenzo finds the third and last key.
+Here we can find our [Quest 3](#Quests) and party member. This location is where Kenzo finds the third and last key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
 ### City
@@ -230,23 +230,23 @@ Biggest location of the game where the player has to find the skyscraper and def
 Puzzles will all be in the dungeon, which is Takada's skyscraper, divided in the different floors.
 
 * In the first floor of Takada's skyscraper, find the [henchmen](#Enemies) that has the key to the lift.
-  1. Defeat all henchmen, including the one in the office, who whill drop the [key](#Items) to the elvator.
+1. Defeat all henchmen, including the one in the office, who whill drop the password to unlock the elvator.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png)
 <br><br>
 
 * (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
-  1. Defeat all henchmen.
-  2. Go to the computer that controls the elevator.
-  3. Turn the elevator on again.
+1. Defeat all henchmen.
+2. Go to the computer that controls the elevator.
+3. Turn the elevator on again.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png)
 <br><br>
 
 * Open the door to the balcony, where the safe box is.
-  1. Go to the main computer.
-  2. Pay attention to the color sequence.
-  3. Repeat the sequence to unlock the balcony door in the console that will appear there.
+1. Go to the main computer.
+2. Pay attention to the color sequence.
+3. Repeat the sequence to unlock the balcony door in the console that will appear there.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png)
 <br><br>
