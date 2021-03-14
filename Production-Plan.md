@@ -8,7 +8,7 @@
   * [First Meeting](#First-Meeting)
   * [Second Meeting](#Second-Meeting)
   * [Third Meeting](#Third-Meeting)
-* [Risk and contingency list](#Risk-and-contingency-list)
+* [Risk and Contingency List](#Risk-and-contingency-list)
 
 ***
 
@@ -110,7 +110,7 @@ A graphic display of the different sprints along with weekly milestones for the 
   * Everything finished, last revision before the due date.
 
 <br><br>
-# RECORD OF MEETINGS
+# Record of Meetings
 A summary of topics discussed in every meeting
 <br><br>
 ## First Meeting
@@ -138,7 +138,7 @@ A summary of topics discussed in every meeting
 
 <br><br>
 
-# RISK AND CONTINGENCY LIST
+# Risk and Contingency List
 A summary of topics or specific parts of the process that the team needs to pay special attention to because of the risk they suppose.
 <br>
 Technical risks
