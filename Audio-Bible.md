@@ -1,7 +1,11 @@
 ## Index
+* [Basic information](#Basic-information)
+* [Audio pillars](#Audio-pillars)
+* [Music](#Music)
+* [Sound effects](#Sound-effects)
+* [Technology](#Technology)
 
-
-## BASIC INFORMATION
+## Basic information
 
 **Description:**
 
@@ -24,14 +28,11 @@ The target audience for this game is to everyone.
 |Game programming|[Ali Hassan](https://github.com/FeroXx07), [Bosco Barber](https://github.com/boscobarberesbert), [Yeray Tarifa](https://github.com/yeraytm)|
 |Game art|[María Calle](https://github.com/mav006), [Carles López](https://github.com/carlesli)|
 
-Quality Assurance:
-
-
-## AUDIO PILLARS
+## Audio pillars
 
 The first pillar to determine the aesthetic of the audio is the calm, relaxed music in the scenarios which go according with the theme of the city, which is urban Japan. Going on with the urban aesthetic, it is important to add some piece of hip hop in the songs, due to it keeps the essence and the scenarios where this is implemented feel more organic. Finally, the addition of traditional RPG songs and fx complements a lot with the type of music and makes a little reference to the firsts RPGs which used this kind of orchestral music.
 
-## MUSIC
+## Music
 
 **Style:**
 The style of the hole soundtrack is calm, taking as a reference Lofi beats that fit the Japanese style in the art.
@@ -47,7 +48,7 @@ During the production of the soundtrack have been recorded in a single track.
 **Dynamic Range:**
 During the gameplay, all the songs and fx will be reproduced at 85% due to the volumen is too high in certain moments and will remain without variations.
 
-## SOUND EFFECTS
+## Sound effects
 
 **Sound palette**
 
@@ -71,7 +72,7 @@ During the gameplay, all the songs and fx will be reproduced at 85% due to the v
 |[footstep.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/footstep.ogg)|Audio used when the player is walking in any scenario of the game.|
 |[select.ogg](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/Output/Assets/Audio/Fx/select.ogg)|Audio used when the player selects an option.|
 
-## TECNOLOGY
+## Technology
 
 **Platform:**
 PC
