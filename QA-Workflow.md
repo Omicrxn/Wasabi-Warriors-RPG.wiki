@@ -1,10 +1,25 @@
+# Index
+
+* [Introduction](#Introduction)
+* [Software](#Software)
+* [Check List](#Check-List)
+* [QA Workflow](#QA-Workflow)
+* [Bug Hunting](#Bug-Hunting)
+* [QA Stylesheet](#QA-Stylesheet)
+* [Quality Testing](#Quality-Testing)
+
+***
+
 # Introduction
 For our QA tests, we will use a specific workflow to ensure that our game works as well as possible. We will do a QA test once a week.
-#Software
+
+# Software
 - Trello
 - Github Issues
+
 # Check List
 Before getting into the workflow, we will start always doing a checklist of how things should work and what elements should appear, etc. We will do this to ensure that none of the QA members forget or overlook a basic mechanic or element.
+
 # QA Workflow
 We wanted a process that followed the following guidelines:
  1. Planning
@@ -38,5 +53,6 @@ The severity needs to follow the following style:
 |![image](https://user-images.githubusercontent.com/46872250/111066937-e9bd8b80-84c1-11eb-9c97-239c2ae1f53c.png) | #E4E669 | Invalid | Invalid issue. |
 |![image](https://user-images.githubusercontent.com/46872250/111066981-238e9200-84c2-11eb-99c5-427f880b43c3.png) | #D876E3 | Question | Mark issue as a question instead of a problem or bug. |
 |![image](https://user-images.githubusercontent.com/46872250/111067004-41f48d80-84c2-11eb-978e-de8305cd4c36.png) | #FFFFFF | Wontfix | Label the issue as not planned to fix.|
-# Playtesting
-Most of the issues will be found via playtesting. We will do two types of playtesting: the first one internally with our QA testers and the second one with playtesters and real users. We will do playtesting and usability and heuristic evaluations .
+
+# Quality Testing
+Most of the issues will be found via playtesting. We will do two types of playtesting: the first one internally with our QA testers and the second one with playtesters and real users. We will do playtesting and usability and heuristic evaluations.
