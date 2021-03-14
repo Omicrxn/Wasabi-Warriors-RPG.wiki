@@ -1,25 +1,25 @@
 # Main Index
 
 * [Project Description](#Project-Description)
-* [Narrative Structure]()
-  * [Storyline]()
-    * [Introduction]()
-    * [In-game Plot]()
-  * [Characters]()
-    * [Main Characters]()
-    * [Non-player Characters (NPC)]()
-* [Gameplay]()
-  * [Core Game Pillars]()
-  * [Main Mechanics]()
-  * [Controls]()
-  * [Combat System]()
-    * [Abilities]()
-    * [Enemy AI]()
-  * [Items]()
-  * [Quests & Puzzles]()
-    * Main Quests
-    * Puzzles
-* [Level Design]()
+* [Narrative Structure](#Narrative-Structure)
+  * [Storyline](#Storyline)
+    * [Introduction](#Introduction)
+    * [In-game Plot](#In-game-Plot)
+  * [Characters](#Characters)
+    * [Main Characters](#Main-Characters)
+    * [Non-player Characters (NPC)](#Non-player-Characters-(NPC))
+* [Gameplay](#Gameplay)
+  * [Core Game Pillars](#Core-Game-Pillars)
+  * [Main Mechanics](#Main-Mechanics)
+  * [Controls](#Controls)
+  * [Combat System](#Combat-System)
+    * [Abilities](#Abilities)
+    * [Enemy AI](#Enemy-AI)
+  * [Items](#Items)
+  * [Quests & Puzzles](#Quests-&-Puzzles)
+    * [Main Quests](#Main-Quests)
+    * [Puzzles](#Puzzles)
+* [Level Design](#Level-Design)
 
 ***
 
@@ -168,11 +168,14 @@ Wasabi Warriors has four main quests for the plot of the narrative which will ha
 4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift, then defeat Kurai Takada in a combat.
 
 ### Puzzles
-All puzzles are situated in the game’s dungeon, Takada’s skyscraper. All three puzzles will consist in unlocking the building’s lift to take it and ascend until reaching the top floor where the final boss (Kurai Takada) is.
+Puzzles will be scatered throughout the playthrough. All puzzles are situated in the game’s dungeon, Takada’s skyscraper. All three puzzles will consist in unlocking the building’s lift to take it and ascend until reaching the top floor where the final boss (Kurai Takada) is.
 
-1. 
-2.
-3.
+1. Move a wooden box in order to find the hidden door to the basement in Erika's restaurant.
+2. Find an opening in the cemetery fence and change control to your dog to fit in and open the fence from the inside.
+3. Look for the key of the backdoor of the second restaurant to sneak in.
+4. In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
+5. (While on the elevator, Takada cut out the electricity of the building, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
+6. The elevator goes up to the second highest floor, so it doesn't reach Takada's office. It can only be reached by stairs, but there are a lot of hitmen defending it. Find a way to distract or confuse them so you can go up the stairs without fighting.
 
 # Level Design
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
