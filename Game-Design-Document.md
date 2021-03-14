@@ -23,12 +23,12 @@
     * [Main Quests](#Main-Quests)
 * [Level Design](#Level-Design)
     * [Maps](#Maps)
-      * [Kenzo House](#Kenzo-House)
+      * [Kenzo's House](#Kenzo-House)
       * [Cemetery](#Cemetery)
       * [Village](#Village)
-      * [Eiken Restaurant](#Eiken-Restaurant)
+      * [Eiken's Restaurant](#Eiken-Restaurant)
       * [Town](#Town)
-      * [Rei Restaurant](#Rei-Restaurant)
+      * [Rei's Restaurant](#Rei-Restaurant)
       * [City](#City)
     * [Puzzles](#Puzzles)
 
@@ -193,27 +193,27 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 # Level Design
 
 ## Maps
-### Kenzo House
+### Kenzo's House
 This location is where the starting point and respawn of the game is found.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
 ### Cemetery
-Here we can find our first [main quest](#Main-Quests).
+Here we can find our [main quest 1](#Main-Quests).
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
 
 ### Village
 This village is where our player's journey to find the keys start.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
-### Eiken Restaurant
-Here we can find our second [main quest](#Main-Quests) along with the first party member (Eiken) to help us and first vault key.
+### Eiken's Restaurant
+Here we can find our [main quest 2](#Main-Quests) along with the first party member (Eiken) to help us and first vault key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
 ### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
-### Rei Restaurant
-Here we can find our third [main quest](#Main-Quests) and party member. This location is where Kenzo finds the third and last key.
+### Rei's Restaurant
+Here we can find our [main quest 3](#Main-Quests) and party member. This location is where Kenzo finds the third and last key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
 ### City
