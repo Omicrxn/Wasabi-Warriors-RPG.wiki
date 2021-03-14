@@ -1,7 +1,6 @@
 # Index
 * [Calendar](#Calendar)
-* [Narrative Structure](#Narrative-Structure)
-  * [Storyline](#Storyline)
+  * [Sprit](#Storyline)
     * [Introduction](#Introduction)
     * [In-game Plot](#In-game-Plot)
   * [Characters](#Characters)
