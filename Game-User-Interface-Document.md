@@ -8,7 +8,7 @@
 
 ## Main Menu
 ### _Main Menu flow diagram_
-![](https://github.com/Omicrxn/Project-II-RPG/blob/master/docs/Wiki/Main%20menu.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/main_menu_diagram.png)
 ### Main Menu & Options layout
 * **Start:** start a new game overwriting existing save game.
 * **Continue:** start a saved game file.
@@ -28,7 +28,7 @@
 
 ## HUD
 ### HUD diagram
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/HUD.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/hud_diagram.png)
 
 * **Map:** enters map screen.
 * **Change character:** changes the main character after a party member.
@@ -40,7 +40,7 @@
 
 ## Pause Menu
 ### _Pause Menu flow diagram_
-![](https://github.com/Omicrxn/Project-II-RPG/blob/master/docs/Wiki/Pause%20menu.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/pause_menu_diagram.png)
 * **Resume:** resumes current gameplay.
 * **Settings:** saves the game and goes to the options screen.
 * **Main menu:** exits the game by saving and goes to the main menu.
@@ -50,7 +50,7 @@
 
 ## Inventory & Stats Menu
 ### _Inventory & Stats flow diagram_
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Inventory%20Menu.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/inventory_menu_diagram.png)
 * **Stats box:** shows the stats of the selected party member.
 * **Items:** shows item slots, including consumables that can be applied to party members.
 
@@ -59,7 +59,7 @@
 
 ## Battle UI
 ### _Battle UI flow diagram_
-![](https://github.com/Omicrxn/Project-II-RPG/blob/master/docs/Wiki/Battle%20Loop.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/battle_ui_diagram.png)
 
 **Battle UI** shows the available actions that the party members can choose in their respective turns.
 ### Battle UI layout
