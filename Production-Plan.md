@@ -1,12 +1,9 @@
 # Index
 * [Calendar](#Calendar)
   * [Sprint 1](#Sprint-1)
-    * [Introduction](#Introduction)
-    * [In-game Plot](#In-game-Plot)
-  * [Characters](#Characters)
-    * [Main Characters](#Main-Characters)
-    * [Enemies](#Enemies)
-    * [Non-player Characters (NPC)](#Non-player-Characters-(NPC))
+  * [Sprint 2](#Sprint-2)
+  * [Sprint 3](#Sprint-3)
+  * [Sprint 4](#Sprint-4)
 * [Record of Meetings](#Record-of-Meetings)
   * [Core Game Pillars](#Core-Game-Pillars)
   * [Main Mechanics](#Main-Mechanics)
@@ -41,7 +38,7 @@ A graphic display of the different sprints along with weekly milestones for the 
   * Everything finished, last revision before the due date.
 
 <br><br>
-
+## SPRINT 2
 | **SPRINT 2 - 18 / 04 - Vertical Slice**       |
 | ------------- |
 | ![alt text](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/sprint2.png) |
