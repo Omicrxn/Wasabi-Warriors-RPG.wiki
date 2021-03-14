@@ -557,27 +557,25 @@ The game is expected to work in any computer with the minimum requirements defin
 | :---: | :---: | :---: | :---: |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | kenzo | 32x32 | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | erika | 32x32 | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | kimono_man | 32x32 | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_officer_worker_walking.gif) | office_worker | 32x32 | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | baker | 32x32  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/dog_walking.gif) | dog | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | eiken | 32x32 | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | rei | 32x32  | .png |
 
 ### Non-player Characters (NPC) & enemies
 
 | Sprite | Name | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | punk | 32x32  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | transuent | 32x32  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | cop | 32x32  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | business_man | 32x32  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | villain | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | bruiser | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | npc_1 | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | npc_2 | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | henchman | 32x32  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | kurai_takada | 32x32  | .png |
 
 ### Items
 
 | Sprite | Name | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | green apple | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | gold nugget | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | green_apple | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | gold_nugget | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | big_vial | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | small_vial | 16x16  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png) | headband | 16x16  | .png |
@@ -589,37 +587,37 @@ The game is expected to work in any computer with the minimum requirements defin
 | Sprite | Name | Size | Format |
 | :---: | :---: | :---: | :---: |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png) | banana | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | razor leaf | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | toxic mushroom | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png) | bread shield | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | orange armor| 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | protective milk | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | razor_leaf | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | toxic_mushroom | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png) | bread_shield | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | orange_armor| 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | protective_milk | 16x16  | .png |
 
 ### Icons
 
 | Sprite | Name | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | offensive skill | 16x16  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) |defensive skill| 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | offensive_skill | 16x16  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) |defensive_skill| 16x16  | .png |
 
 ### Scenes & maps
 
 *All the map images are a preview example from the assets, the final maps will have changes
 | Preview | Scene | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/main_menu.png) | Menu | 1280x720px  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png) | LogoScreen | 1280x720px  | .png |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png) | Dontonbori| 60x70 tiles  | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | BossRoom | 11x12 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_2.png) | Office| 15x18 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant.png) | Bakery | 18x11 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.gif) | Restaurant | 18x11 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png) | Suburbs | 24x22 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.gif) | Kanagawa | 24x18 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.gif) | Graveyard | 20x16 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard_dungeon.png) | GraveyardDungeon | 60x70 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.gif) | Osaka | 34x18 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/city.png) | StandardCity| 24x22 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/main_menu.png) | menu | 1280x720px  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png) | logo_screen | 1280x720px  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png) | city_bottom | 60x70 tiles  | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | boss_room | 11x12 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_2.png) | office | 15x18 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant.png) | rei_restaurant | 18x11 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.gif) | eiken_restaurant | 18x11 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png) | kenzo_house | 24x22 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.gif) | town | 24x18 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.gif) | cemetery | 20x16 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard_dungeon.png) | graveyard_dungeon| 60x70 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.gif) | osaka | 34x18 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/city.png) | village | 24x22 tiles | .xml |
 
 # Hardware and Software Requirements
 
