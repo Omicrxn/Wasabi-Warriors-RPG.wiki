@@ -115,12 +115,12 @@ The technical risks of a game are all the difficulties and complications that th
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | BossRoom | 11x12 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_2.png) | Office| 15x18 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant.png) | Bakery | 18x11 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.png) | Restaurant | 18x11 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.gif) | Restaurant | 18x11 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png) | Suburbs | 24x22 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.png) | Kanagawa | 24x18 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.png) | Graveyard | 20x16 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.gif) | Kanagawa | 24x18 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.gif) | Graveyard | 20x16 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard_dungeon.png) | GraveyardDungeon | 60x70 tiles | .xml |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.png) | Osaka | 34x18 tiles | .xml |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.gif) | Osaka | 34x18 tiles | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/city.png) | StandardCity| 24x22 tiles | .xml |
 
 # Code Style Guidelines
