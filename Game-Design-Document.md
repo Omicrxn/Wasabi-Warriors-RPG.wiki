@@ -157,7 +157,40 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Vault Key** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png) | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
 
 ## Quests & Puzzles
+Wasabi Warriors has four main quests for the plot of the narrative which will have NPC’s dialogues in order to help the player to find some of the buildings.
 
+### Main Quests
+1. Visit the cemetery to pay respects for Erika.
+2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.
+3. Find the second key in Rei’s restaurant with the help of Eiken.
+4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift, then defeat Kurai Takada in a combat.
+
+### Puzzles
+All puzzles are situated in the game’s dungeon, Takada’s skyscraper. All three puzzles will consist in unlocking the building’s lift to take it and ascend until reaching the top floor where the final boss (Kurai Takada) is.
+
+1. 
+2.
+3.
 
 # Level Design
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/bottom_city.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_first.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_second.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_third.png)
