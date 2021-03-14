@@ -1,6 +1,6 @@
 # Index
 
-* [About us]()
+* [About us](#About Us)
 * [Art style]()
 * [References]()
 * [Moodboard]()
