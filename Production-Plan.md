@@ -1,6 +1,6 @@
 # Index
 * [Calendar](#Calendar)
-  * [Sprit](#Storyline)
+  * [Sprint 1](#Sprint-1)
     * [Introduction](#Introduction)
     * [In-game Plot](#In-game-Plot)
   * [Characters](#Characters)
