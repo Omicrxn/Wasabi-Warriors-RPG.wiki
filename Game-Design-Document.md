@@ -168,12 +168,17 @@ Wasabi Warriors has four main quests for the plot of the narrative which will ha
 4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift, then defeat Kurai Takada in a combat.
 
 ### Puzzles
-Puzzles will be scatered throughout the playthrough.
-1. Move a wooden box in order to find the hidden door to the basement in Erika's restaurant.
-2. Find an opening in the cemetery fence and change control to your dog to fit in and open the fence from the inside.
-3. Look for the key of the backdoor of the second restaurant to sneak in.
-4. In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
-5. (While on the elevator, Takada cut out the electricity of the building, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
+Puzzles will be in the dungeon, which is Takada's skyscraper.
+* In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
+  * Defeat all hitman, including the one in the office, who whill drop the key to the elvator (1)
+* (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
+  * Defeat all hitmen. (1)
+  * Go to the computer that controls the elevator. (2)
+  * Turn the elevator on again. (3)
+* Open the door to the balcony, where the safe box is.
+  * Go to the main computer. (1)
+  * Pay attention to the color sequence. (2)
+  * Repeat the sequence to unlock the balcony door. (3)
 
 # Level Design
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
