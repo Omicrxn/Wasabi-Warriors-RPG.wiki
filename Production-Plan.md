@@ -12,7 +12,7 @@
 
 ***
 
-# CALENDAR
+# Calendar
 A graphic display of the different sprints along with weekly milestones for the team to follow.
 <br><br>
 ## SPRINT 1
