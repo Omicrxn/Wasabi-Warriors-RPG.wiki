@@ -64,24 +64,24 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 | Name | Sprite | Description |
 | :---: | :---: | :--- |
-| Kenzo | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif) | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
-| Erika | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif) | Former chef and owner of one of the best restaurants of the region. She is considered a cuisine genius for her secret "Dragon's Breath" recipe made with wasabi. |
-| Eiken | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif) | Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. **Party Member** |
-| Rei | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif) | Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. **Party Member** |
+| Kenzo | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif"> </p> | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
+| Erika | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif"> </p> | Former chef and owner of one of the best restaurants of the region. She is considered a cuisine genius for her secret "Dragon's Breath" recipe made with wasabi. |
+| Eiken | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif"> </p> | Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. **Party Member** |
+| Rei | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif"> </p> | Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. **Party Member** |
 
 ### Enemies
 | Name | Sprite | Overview |
 | :---: | :---: | :--- |
-| **Kurai Takada** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif) | The main villian of this story and the biggest Erika's competitor. He is responsible of the Erika's murder and has her vault box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. He lives in the highest skyscraper of the city and is the final boss of the game. |
-| Bruiser | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif) | Common enemy bruiser paid by Takada that stole Erika's vault and killed her. |
-| Henchman | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif) | Enemy found in Takada's skyscraper that will challenge Kenzo to a combat. |
+| **Kurai Takada** | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif"> </p> | The main villian of this story and the biggest Erika's competitor. He is responsible of the Erika's murder and has her vault box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. He lives in the highest skyscraper of the city and is the final boss of the game. |
+| Bruiser | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif"> </p> | Common enemy bruiser paid by Takada that stole Erika's vault and killed her. |
+| Henchman | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif"> </p> | Enemy found in Takada's skyscraper that will challenge Kenzo to a combat. |
 
 ### Non-player Characters (NPC)
 | Sprite | Overview |
 | :---: | :--- |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif) | NPC that will tell us where is the first restaurant (Eiken) after completing the first optional quest of the game (dialogue). |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif) | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third optional quest of the game (dialogue). |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif) | NPC that will offer us a Hachimaki after having a dialogue. |
+| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif"> </p> | NPC that will tell us where is the first restaurant (Eiken) after completing the first optional quest of the game (dialogue). |
+| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif"> </p> | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third optional quest of the game (dialogue). |
+| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif"> </p> | NPC that will offer us a Hachimaki after having a dialogue. |
 
 # Gameplay
 ## Core Game Pillars
@@ -127,12 +127,12 @@ The two different options in combat are attacks and defenses, these are the two 
 
 | Ability | Type | Stats |
 | :---: | :---: | :---: |
-| Banana Throw  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 15 DP |
-| Razor Leaf  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 25 DP |
-| Toxic Mushroom  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png) | Attack ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png) | 20 DP |
-| Bread Shield  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Reduces next attack suffered in -15 DP |
-| Orange Armor  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Prevents from being attacked next turn. |
-| Protective Milk  ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png) | Defense ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png) | Allows choosing a party member and restores 25 HP of it. |
+| Banana Throw <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/banana.png"> </p> | Attack <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png"> </p> | 15 DP |
+| Razor Leaf <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/leaf.png"> </p> | Attack <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png"> </p> | 25 DP |
+| Toxic Mushroom <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/mushroom.png"> </p> | Attack <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/attack.png"> </p> | 20 DP |
+| Bread Shield <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/bread.png"> </p> | Defense <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png"> </p> | Reduces next attack suffered in -15 DP |
+| Orange Armor <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/orange.png"> </p> | Defense <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png"> </p> | Prevents from being attacked next turn. |
+| Protective Milk <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/milk.png"> </p> | Defense <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/defense.png"> </p> | Allows choosing a party member and restores 25 HP of it. |
 
 ### Enemy AI
 The enemy will be programmed to choose in each turn what mode to enter, if it’s attacking or defending, and moreover select to attack (if possible) the player party member that has the lowest HP. This system will consist in a balanced design of brain structure for our enemies.
@@ -150,13 +150,13 @@ The items are a useful option to use before or into combat to boost some stats o
 
 | Item | Description | Stats |
 | :---: | :--- | :---: |
-| **Green Apple** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png) | This useful piece of fruit is often found in rural towns and very common. Restores some health points. | +10 HP |
-| **Gold Nugget** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png) | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
-| **Small Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png) | Limited healing vial that restores a big amount of health. | +50 HP |
-| **Max Healing** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png) | Full healing vial that restores all the character’s health points. | +MAX HP |
-| **Reviving Shot** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png) | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
-| **Hachimaki** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png) | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
-| **Vault Key** ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png) | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
+| **Green Apple** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/apple.png"> </p> | This useful piece of fruit is often found in rural towns and very common. Restores some health points. | +10 HP |
+| **Gold Nugget** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/gold.png"> </p> | Precious little gold grain used as a symbol of skill. Increases the attacker’s power. | +10 DP |
+| **Small Healing** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/small_vial.png"> </p> | Limited healing vial that restores a big amount of health. | +50 HP |
+| **Max Healing** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png"> </p> | Full healing vial that restores all the character’s health points. | +MAX HP |
+| **Reviving Shot** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png"> </p> | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
+| **Hachimaki** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png"> </p> | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
+| **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
 
 ## Quests & Puzzles
 Wasabi Warriors has four main quests for the plot of the narrative which will have NPC’s dialogues in order to help the player to find some of the buildings.
@@ -169,24 +169,27 @@ Wasabi Warriors has four main quests for the plot of the narrative which will ha
 
 ### Puzzles
 Puzzles will be in the dungeon, which is Takada's skyscraper.
-* In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
-  * Defeat all hitman, including the one in the office, who whill drop the key to the elvator (1)
+* In the first floor of Takada's skyscraper, find the henchmen that has the key to the lift.
+1. Defeat all henchmen, including the one in the office, who whill drop the key to the elvator (1)
 <br><br>
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png)
+<p align="center"> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png"> </p>
 <br><br>
+
 * (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
-  * Defeat all hitmen. (1)
-  * Go to the computer that controls the elevator. (2)
-  * Turn the elevator on again. (3)
+1. Defeat all henchmen.
+2. Go to the computer that controls the elevator.
+3. Turn the elevator on again.
 <br><br>
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png)
+<p align="center"> <img width="1233" height="823" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png"> </p>
 <br><br>
+
 * Open the door to the balcony, where the safe box is.
-  * Go to the main computer. (1)
-  * Pay attention to the color sequence. (2)
-  * Repeat the sequence to unlock the balcony door. (3)
+1. Go to the main computer.
+2. Pay attention to the color sequence.
+3. Repeat the sequence to unlock the balcony door in the console that will appear there.
 <br><br>
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png)
+<p align="center"> <img width="1014" height="1042" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png"> </p>
+<br><br>
 
 # Level Design
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
