@@ -91,16 +91,11 @@ House located in the Osaka's suburbs and is where Kenzo has been living during l
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/suburbs.png)
 
-**Top city**
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
-
 **City**
 
 This city is located in the Japanese region of Otaru and is where the the plot will be developed.
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png)
-
 
 **Osaka**
 
@@ -108,7 +103,7 @@ The city where kenzo grew up and has lived all his life.
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/osaka.gif)
 
-**Kanagawa**
+**Town**
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/kanagawa.gif)
 
@@ -126,7 +121,7 @@ Different restaurants that Kenzo will have to visit to get the differnt keys tha
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/example_restaurant_2.gif)
 
-**Graveyard**
+**Cemetery**
 
 Cemetery where Erika is resting in peace and appears her ghost to Kenzo to tell him the objective he will have to do.
 
