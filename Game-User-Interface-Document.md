@@ -1,10 +1,10 @@
 # Index
-Main Menu
-HUD
-Pause Menu
-Inventory & Stats Menu
-Battle UI
-
+* [Main Menu](#Main-Menu)
+* [HUD](#HUD)
+* [Pause Menu](#Pause-Menu)
+* [Inventory & Stats Menu](#Inventory-&-Stats-Menu)
+* [Battle UI](#Battle-UI)
+* [Sprites](#Sprites)
 
 ## Main Menu
 ### _Main Menu flow diagram_
@@ -63,3 +63,11 @@ Battle UI
 **Battle UI** shows the available actions that the party members can choose in their respective turns.
 ### Battle UI layout
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/BATTLEUI.png)
+
+## Sprites
+### Buttons spritesheet
+![Buttons spritesheet](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Sprites/buttons_spritesheet.png)
+### Icons spritesheet
+![Icons spritesheet](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Sprites/icons_spritesheet.png)
+### Misc spritesheet
+![Misc spritesheets](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Sprites/misc_spritesheet.png)
