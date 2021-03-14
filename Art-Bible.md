@@ -13,9 +13,8 @@
 
 This project was created for the Project II subject in the Bachelor's degree in Video Game Design and Development, under the supervision of [Ramon Santamaría](https://github.com/raysan5). This project is being developed by the group BatCat Studios.
 
-<p align="center">
-  <img width="1280" height="720" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png">
-</p>
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png)
+
 
 |Role|Name|
 |----|----|
