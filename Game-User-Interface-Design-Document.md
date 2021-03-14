@@ -38,7 +38,7 @@
 * **Pause:** pop-ups a pause menu screen.
 
 ## HUD layout
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/hud.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/HUD.png)
 
 # Pause Menu
 ## _Pause Menu flow diagram_
