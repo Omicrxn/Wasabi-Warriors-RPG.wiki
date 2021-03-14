@@ -1,9 +1,17 @@
 # Introduction
 For our QA tests, we will use a specific workflow to ensure that our game works as well as possible. We will do a QA test once a week.
+#Software
+- Trello
+- Github Issues
 # Check List
 Before getting into the workflow, we will start always doing a checklist of how things should work and what elements should appear, etc. We will do this to ensure that none of the QA members forget or overlook a basic mechanic or element.
 # QA Workflow
-We wanted a process that followed the following guidelines 1. Planning, 2. Analysis and design, 3. Implementation and Execution and 4. Reporting. So in conclusion we decided that the QA Workflow process will look as follows: 
+We wanted a process that followed the following guidelines:
+ 1. Planning
+ 2. Analysis and design
+ 3. Implementation and Execution 
+ 4. Reporting. So in conclusion we decided that the QA Workflow process will look as follows: 
+
 ![QA Workflow](https://user-images.githubusercontent.com/46872250/111066244-3901bd00-84be-11eb-9f81-196d43b1e579.png)
 
 - Incoming issues & feedback: Here we will list all the issues found by the QA when testing and all the problems that our users have found.
