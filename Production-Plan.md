@@ -7,7 +7,7 @@
     * [Main Characters](#Main-Characters)
     * [Enemies](#Enemies)
     * [Non-player Characters (NPC)](#Non-player-Characters-(NPC))
-* [Gameplay](#Gameplay)
+* [Record of Meetings](#Record-of-Meetings)
   * [Core Game Pillars](#Core-Game-Pillars)
   * [Main Mechanics](#Main-Mechanics)
   * [Controls](#Controls)
