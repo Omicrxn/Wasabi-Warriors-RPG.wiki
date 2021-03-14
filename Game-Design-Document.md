@@ -101,9 +101,9 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 * Turn-based Combat: the player will face different enemies in battles(#Combat-System) developed in turns, each player of the player's party or enemy will have one opportunity to attack or defend per turn. In combat, the player will be able to use different [abilities](#abilities) and boost them with [items](#items).
 
-* Exploration: the player should investigate each area and dungeon to search for common items and special and unique objects in order to advance in the story.
+* Exploration: the player should investigate each area and dungeon to search for common [items](#items) and special and unique objects in order to advance in the story.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The quests(#Quests) are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge the player's skill while solving the three different puzzles of the dungeon.
+* Quests & Progression: the player will have different [quests](#Quests) to complete in order to upgrade different items. The quests are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge the player's skill while solving the three different puzzles of the dungeon.
 
 * Social Interaction: cooperation between party members and what other non-player characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
@@ -113,16 +113,16 @@ Wasabi Warriors has simple mechanics to experience more accessible gameplay with
 | Mechanic | Description |
 | :---: | :--- |
 | **Movement** | The player can move freely through the map / level areas whether there is a walkable path and it is an unlocked area. |
-| **Combat Attack** | The [combat System](#Combat-System) implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
-| **Combat Defense** | The [combat System](#Combat-System) implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
-| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or [items](#Items) needed for the combats that can be found around the map. |
+| **Combat Attack** | The [combat system](#Combat-System) implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
+| **Combat Defense** | The [combat system](#Combat-System) implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
+| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found around the map. |
 | **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. Each party member is obtained by completing [quests](#Quests).
 
 ## Core Game Loop
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/core_game_loop.png)
 
 ### Respawn & Losing
-At the beginning of Wasabi Warriors, the player will appear in front of [Kenzo's house] and starts their gameplay.
+At the beginning of Wasabi Warriors, the player will appear in front of [Kenzo's house](#Kenzos-House) and starts their gameplay.
 
 On the other hand, when a player loses a party member because it has been defeated, this member will remain inactive until it is revived by the player. The worst case scenario is when the player is completely defeated and loses all the party members, then it will appear a Game Over screen and restart all the game spawning in front on Kenzo's house as well.
 
@@ -141,7 +141,7 @@ On the other hand, when a player loses a party member because it has been defeat
 ## Combat System
 The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 3 (so the player can carry all the 3 party members in a battle to fight other 3 enemies as maximum).
 
-The turns will start by the first character (party member) of the player always. On the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
+The turns will start by the first character ([party member](#Main-Characters)) of the player always. On the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
 Then, the rest of turns will be shifting between both sides of the battle and for the player the option to choose the party member to use at the time will be free, but for the enemy will be in order.
 
 ### Abilities
@@ -181,17 +181,17 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. Obtained through [quests](#Quests). | NaN |
 
 ## Quests
-Wasabi Warriors has four quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, as well as second and third keys. Some of the quests will have NPC’s dialogues in order to help the player to find some of the buildings.
+Wasabi Warriors has four quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, as well as second and third **vault keys**. Some of the quests will have NPC’s dialogues in order to help the player to find some of the buildings.
 
 This are the 4 quests that the player must achieve:
 
-**1. Visit the cemetery to pay respects for Erika interacting with her tomb.**
+  **1. Visit the cemetery to pay respects for Erika interacting with her tomb.**
 <br><br>
-**2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.**
+  **2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.**
 <br><br>
-**3. Find the second key in Rei’s restaurant with the help of Eiken.**
+  **3. Find the second key in Rei’s restaurant with the help of Eiken.**
 <br><br>
-**4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.**
+  **4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.**
 <br><br>
 
 # Level Design
@@ -230,24 +230,23 @@ Biggest location of the game where the player has to find the skyscraper and def
 Puzzles will all be in the dungeon, which is Takada's skyscraper, divided in the different floors.
 
 * In the first floor of Takada's skyscraper, find the [henchmen](#Enemies) that has the key to the lift.
-1. Defeat all henchmen, including the one in the office, who whill drop the [key](#Items) to the elvator.
+  1. Defeat all henchmen, including the one in the office, who whill drop the [key](#Items) to the elvator.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png)
 <br><br>
 
 * (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
-1. Defeat all henchmen.
-2. Go to the computer that controls the elevator.
-3. Turn the elevator on again.
+  1. Defeat all henchmen.
+  2. Go to the computer that controls the elevator.
+  3. Turn the elevator on again.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png)
 <br><br>
 
 * Open the door to the balcony, where the safe box is.
-1. Go to the main computer.
-2. Pay attention to the color sequence.
-3. Repeat the sequence to unlock the balcony door in the console that will appear there.
+  1. Go to the main computer.
+  2. Pay attention to the color sequence.
+  3. Repeat the sequence to unlock the balcony door in the console that will appear there.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png)
 <br><br>
-
