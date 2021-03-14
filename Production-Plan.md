@@ -1,4 +1,28 @@
-# Production plan
+### Production plan
+# Index
+
+* [Project Description](#Project-Description)
+* [Narrative Structure](#Narrative-Structure)
+  * [Storyline](#Storyline)
+    * [Introduction](#Introduction)
+    * [In-game Plot](#In-game-Plot)
+  * [Characters](#Characters)
+    * [Main Characters](#Main-Characters)
+    * [Enemies](#Enemies)
+    * [Non-player Characters (NPC)](#Non-player-Characters-(NPC))
+* [Gameplay](#Gameplay)
+  * [Core Game Pillars](#Core-Game-Pillars)
+  * [Main Mechanics](#Main-Mechanics)
+  * [Controls](#Controls)
+  * [Combat System](#Combat-System)
+    * [Abilities](#Abilities)
+    * [Enemy AI](#Enemy-AI)
+  * [Items](#Items)
+  * [Quests](#Quests)
+    * [Main Quests](#Main-Quests)
+* [Level Design](#Level-Design)
+    * [Maps](#Maps)
+    * [Puzzles](#Puzzles)
 
 # CALENDAR
 A graphic display of the different sprints along with weekly milestones for the team to follow.
