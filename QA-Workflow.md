@@ -16,17 +16,17 @@ We wanted a process that followed the following guidelines 1. Planning, 2. Analy
 # Bug Hunting
 We will find bugs and problems in multiple ways. The first one and more common will be by GitHub issues. In there our users and players will post the issues they encounter during the playtesting sessions and once the gold is released. Next, we will be checking through the whole process for bugs and problems. Those will be listed internally in trello checklist. Finally the last way to find bugs will be by checking that all functions needed for the sprints work correctly. Every sprint we will check the needed functinoalities and milestones and if any of them doesn't work as expected we will put them into the issues section of our QA Workflow.
 
-#QA Stylesheet
+# QA Stylesheet
 Our bug reports will follow the GitHub issue format where we will include a short description of the problem, the steps required to reproduce it if possible and the bug severity. Any additional information such as possible solution or ideas or more detailed description will be encouraged but not necessary since it is not always available.
 The severity needs to follow the following style:
-| Image| Color hex | Text |
-| :---: | :---: | :---: |
-|![bug](https://user-images.githubusercontent.com/46872250/111066493-acf09500-84bf-11eb-9c26-663edd576286.png) | #D73A4A | Bug |
-|![image](https://user-images.githubusercontent.com/46872250/111066609-2c7e6400-84c0-11eb-9f64-77bd41b95c6d.png)| #0075CA| Documentation |
-|![image](https://user-images.githubusercontent.com/46872250/111066782-17560500-84c1-11eb-8cfc-649fe51d7275.png)| #CFD3D7 | Duplicate |
-|![image](https://user-images.githubusercontent.com/46872250/111066692-a7e01580-84c0-11eb-9d11-1f719d4eae82.png) | #A2EEEF | enhancement |
-|![image](https://user-images.githubusercontent.com/46872250/111066748-ed044780-84c0-11eb-853a-97f6efcc3d51.png) | #7057FF | Good first issue |
-|![image](https://user-images.githubusercontent.com/46872250/111066824-4ff5de80-84c1-11eb-8e10-79dea5e6312a.png) | #008672 | Help wanted |
-|![image](https://user-images.githubusercontent.com/46872250/111066937-e9bd8b80-84c1-11eb-9c97-239c2ae1f53c.png) | #E4E669 | Invalid |
-|![image](https://user-images.githubusercontent.com/46872250/111066981-238e9200-84c2-11eb-99c5-427f880b43c3.png) | #D876E3 | Question |
-|![image](https://user-images.githubusercontent.com/46872250/111067004-41f48d80-84c2-11eb-978e-de8305cd4c36.png) | #FFFFFF | Wontfix |
+| Image| Color hex | Text | Use Case |
+| :---: | :---: | :---: | :---: |
+|![bug](https://user-images.githubusercontent.com/46872250/111066493-acf09500-84bf-11eb-9c26-663edd576286.png) | #D73A4A | Bug | Report a bug. |
+|![image](https://user-images.githubusercontent.com/46872250/111066609-2c7e6400-84c0-11eb-9f64-77bd41b95c6d.png)| #0075CA| Documentation | Label a documentation error, typo or similar. |
+|![image](https://user-images.githubusercontent.com/46872250/111066782-17560500-84c1-11eb-8cfc-649fe51d7275.png)| #CFD3D7 | Duplicate | Mark the issue as duplicated issue. (Recommended to link the first related issue) |
+|![image](https://user-images.githubusercontent.com/46872250/111066692-a7e01580-84c0-11eb-9d11-1f719d4eae82.png) | #A2EEEF | Enhancement | Label as an enhancement suggestion. |
+|![image](https://user-images.githubusercontent.com/46872250/111066748-ed044780-84c0-11eb-853a-97f6efcc3d51.png) | #7057FF | Good first issue | Mark as first issue. |
+|![image](https://user-images.githubusercontent.com/46872250/111066824-4ff5de80-84c1-11eb-8e10-79dea5e6312a.png) | #008672 | Help wanted | Ask for help |
+|![image](https://user-images.githubusercontent.com/46872250/111066937-e9bd8b80-84c1-11eb-9c97-239c2ae1f53c.png) | #E4E669 | Invalid | Invalid issue. |
+|![image](https://user-images.githubusercontent.com/46872250/111066981-238e9200-84c2-11eb-99c5-427f880b43c3.png) | #D876E3 | Question | Mark issue as a question instead of a problem or bug. |
+|![image](https://user-images.githubusercontent.com/46872250/111067004-41f48d80-84c2-11eb-978e-de8305cd4c36.png) | #FFFFFF | Wontfix | Label the issue as not planned to fix.|
