@@ -639,7 +639,7 @@ The game is expected to work in any computer with the minimum requirements defin
 
 Here you can find the folder layout that we will be using on our project. However, minimal changes could be made.
 
-![Folder Layout](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Folder%20Structure.png)
+![Folder Layout](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/folder_structure.png)
 
 ## Data Sharing
 
