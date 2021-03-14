@@ -5,18 +5,12 @@
   * [Sprint 3](#Sprint-3)
   * [Sprint 4](#Sprint-4)
 * [Record of Meetings](#Record-of-Meetings)
-  * [Core Game Pillars](#Core-Game-Pillars)
-  * [Main Mechanics](#Main-Mechanics)
-  * [Controls](#Controls)
-  * [Combat System](#Combat-System)
-    * [Abilities](#Abilities)
-    * [Enemy AI](#Enemy-AI)
-  * [Items](#Items)
-  * [Quests](#Quests)
-    * [Main Quests](#Main-Quests)
+  * [First Meeting](#First-Meeting)
+  * [Second Meeting](#Second Meeting)
+  * [Third Meeting](#Third Meeting)
+  * [Forth Meeting](#Forth -Meeting)
 * [Risk and contingency list](#Risk-and-contingency-list)
-    * [Maps](#Maps)
-    * [Puzzles](#Puzzles)
+
 ***
 
 # CALENDAR
@@ -66,7 +60,7 @@ A graphic display of the different sprints along with weekly milestones for the 
   * Everything finished, last revision before the due date.
 
 <br><br>
-
+## SPRINT 3
 | **SPRINT 3 - 16 / 05 - Alpha**     |
 | ------------- |
 | ![alt text](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/sprint3.png) |
@@ -95,7 +89,7 @@ A graphic display of the different sprints along with weekly milestones for the 
   * Everything finished, last revision before the due date.
 
 <br><br>
-
+## SPRINT 4
 | **SPRINT 4 - 03 / 06 - Gold**     |
 | ------------- |
 | ![alt text](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/sprint4.png) |
@@ -120,19 +114,19 @@ A graphic display of the different sprints along with weekly milestones for the 
 # RECORD OF MEETINGS
 A summary of topics discussed in every meeting
 <br><br>
-__First Meeting__
+## First Meeting
 * Decision of the art theme
 * Decided the role of each team member
 <br><br>
 
-__Second Meeting__
+## Second Meeting
 * Talked about turn-based combat: how to decide the attacks and their types.
 * We ended up choosing a team combat into a separated environment with all the characters involved in the battle.
 * Discussed about the GUI of dialogs, combats and menus. How the text should be displayed, icons to use depending on the peripheral in use (keyboard or gamepad).
 * How to plan the narrative: we decided to have an unlockable dungeon through collecting special items (such as keys in each town) to open it at the end of the game after collecting all these special items.
 <br><br>
 
-__Third Meeting__
+## Third Meeting
 * Review of the elements of the HUD, general opinions and suggestions.
 * Finished Story concept between all the members.  
 * First suggestion of the name of the game: Wasabi Warriors
