@@ -133,7 +133,7 @@ The technical risks of a game are all the difficulties and complications that th
 *All the map images are a preview example from the assets, the final maps will have changes
 | Preview | Scene | Size | Format |
 | :---: | :---: | :---: | :---: |
-| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/MAINMENU.png) | Menu | 1280x720px  | .png |
+| ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/main_menu.png) | Menu | 1280x720px  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/logo_scene.png) | LogoScreen | 1280x720px  | .png |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/dontombori.png) | Dontonbori| 60x70 tiles  | .xml |
 | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/building_1.png) | BossRoom | 11x12 tiles | .xml |
