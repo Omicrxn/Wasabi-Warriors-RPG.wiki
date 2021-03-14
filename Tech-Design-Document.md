@@ -15,7 +15,7 @@
     * [2. Variables](#2-Variables)
     * [3. Loops](#3-Loops)
     * [4. Conditionals](#4-Conditionals)
-    * [5. Classes and structs](#5-Classes-and-structs)
+    * [5. Classes and Structs](#5-Classes-and-Structs)
     * [XML](#XML)
 * [UML (Code Organization Overview)](#UML-Code-Organization-Overview)
 * [Branch Workflow](#Branch-Workflow)
