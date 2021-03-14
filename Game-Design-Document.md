@@ -195,6 +195,7 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 ## Maps
 ### Kenzo House
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
+<br><br>
 
 ### Cemetery
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
