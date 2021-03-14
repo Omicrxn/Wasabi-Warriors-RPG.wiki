@@ -43,6 +43,8 @@
     * [Gold](#Gold)
 * [External libraries](#External-Libraries)
 
+***
+
 # Introduction
 
 This is the Tech Design Document for Wasabi Warriors, a role-playing videogame developed by Bat Cat Studios in which you'll have to deal with different hazards in the urban Japanese city of Osaka, facing different enemies that hide there in order to solve a threatening mystery.
