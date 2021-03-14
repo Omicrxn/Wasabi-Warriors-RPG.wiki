@@ -13,7 +13,7 @@
   * [Core Game Pillars](#Core-Game-Pillars)
   * [Main Mechanics](#Main-Mechanics)
   * [Core Game Loop](#Core-Game-Loop)
-    * [Respawn & Losing](#Respawn-&-Losing)
+    * [Respawn & Losing](#respawn--losing)
   * [Controls](#Controls)
   * [Combat System](#Combat-System)
     * [Abilities](#Abilities)
