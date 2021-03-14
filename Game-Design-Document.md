@@ -17,6 +17,8 @@
     * [Enemy AI]()
   * [Items]()
   * [Quests & Puzzles]()
+    * Main Quests
+    * Puzzles
 * [Level Design]()
 
 ***
