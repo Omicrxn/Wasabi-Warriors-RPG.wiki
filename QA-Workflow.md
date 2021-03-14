@@ -1,10 +1,10 @@
 # Introduction
 For our QA tests, we will use a specific workflow to ensure that our game works as well as possible. We will do a QA test once a week.
-# Check list
+# Check List
 Before getting into the workflow, we will start always doing a checklist of how things should work and what elements should appear, etc. We will do this to ensure that none of the QA members forget or overlook a basic mechanic or element.
 # QA Workflow
 We wanted a process that followed the following guidelines 1. Planning, 2. Analysis and design, 3. Implementation and Execution and 4. Reporting. So in conclusion we decided that the QA Workflow process will look as follows: 
-![QA Workflow](https://user-images.githubusercontent.com/46872250/111065989-f986a100-84bc-11eb-9273-b79cccb4546d.png)
+![QA Workflow](https://user-images.githubusercontent.com/46872250/111066244-3901bd00-84be-11eb-9f81-196d43b1e579.png)
 
 - Incoming issues & feedback: Here we will list all the issues found by the QA when testing and all the problems that our users have found.
 - Additional functionality: Here we will list all the features that are not issues nor feedback but features necessary for our sprints that have not been tested yet. This way we can see if they work well or they have issues.
@@ -12,3 +12,18 @@ We wanted a process that followed the following guidelines 1. Planning, 2. Analy
 - Developers review: Issues and features being fixed by developers.
 - Checking: Features and issues that have been fixed by developers and that at the moment QA members are re-testing.
 - Verification: In this process, our Lead will do a final check so that everything works as expected.
+
+# Bug Hunting
+We will find bugs and problems in multiple ways. The first one and more common will be by GitHub issues. In there our users and players will post the issues they encounter during the playtesting sessions and once the gold is released. Next, we will be checking through the whole process for bugs and problems. Those will be listed internally in trello checklist. Finally the last way to find bugs will be by checking that all functions needed for the sprints work correctly. Every sprint we will check the needed functinoalities and milestones and if any of them doesn't work as expected we will put them into the issues section of our QA Workflow.
+
+#QA Stylesheet
+Our bug reports will follow the GitHub issue format where we will include a short description of the problem, the steps required to reproduce it if possible and the bug severity. Any additional information such as possible solution or ideas or more detailed description will be encouraged but not necessary since it is not always available.
+The severity needs to follow the following style:
+| Image| Color hex | Text |
+| :---: | :---: | :---: |
+|![bug](https://user-images.githubusercontent.com/46872250/111066493-acf09500-84bf-11eb-9c26-663edd576286.png) | #D73A4A | Bug |
+|![image](https://user-images.githubusercontent.com/46872250/111066609-2c7e6400-84c0-11eb-9f64-77bd41b95c6d.png)| #0075CA| Documentation |
+|![image](https://user-images.githubusercontent.com/46872250/111066782-17560500-84c1-11eb-8cfc-649fe51d7275.png)| #CFD3D7 | Duplicate |
+|![image](https://user-images.githubusercontent.com/46872250/111066692-a7e01580-84c0-11eb-9d11-1f719d4eae82.png) | #A2EEEF | enhancement |
+|![image](https://user-images.githubusercontent.com/46872250/111066748-ed044780-84c0-11eb-853a-97f6efcc3d51.png) | #7057FF | Good first issue |
+|![image](https://user-images.githubusercontent.com/46872250/111066824-4ff5de80-84c1-11eb-8e10-79dea5e6312a.png) | #008672 | Good first issue |
