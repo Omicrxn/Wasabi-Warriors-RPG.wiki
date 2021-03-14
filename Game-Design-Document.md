@@ -86,19 +86,21 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif"> </p> | NPC that will offer us a Hachimaki after having a dialogue. |
 
 # Gameplay
+
 ## Core Game Pillars
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_pillars.png)
-* Turn-based Combat: the player will face different enemies in battles developed in turns, each player of the player's party system or enemy will have one opportunity to attack or defend per turn. In combat the player will be able to use different abilities and boost them with items.
 
-* Exploration: the player should investigate into each area and dungeon to search for common items and special and unique objects in order to advance in the story.
+* Turn-based Combat: the player will face different enemies in battles developed in turns, each player of the player's party system or enemy will have one opportunity to attack or defend per turn. In combat, the player will be able to use different abilities and boost them with items.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge player's skill while solving the three different puzzles of the dungeon.
+* Exploration: the player should investigate each area and dungeon to search for common items and special and unique objects in order to advance in the story.
+
+* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge the player's skill while solving the three different puzzles of the dungeon.
 
 * Social Interaction: cooperation between party members and what other non-player characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
 ## Main Mechanics
-Wasabi Warriors has simple mechanics to experience a more accessible gameplay without losing depth in dynamics. The main mechanics aimed to be implemented in the game are:
+Wasabi Warriors has simple mechanics to experience more accessible gameplay without losing depth in dynamics. The main mechanics aimed to be implemented in the game are:
 
 | Mechanic | Description |
 | :---: | :--- |
