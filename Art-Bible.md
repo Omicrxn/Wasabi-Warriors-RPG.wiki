@@ -2,10 +2,7 @@
 
 * [About us]()
 * [Art style]()
- * [Graphic style]()
- * [Main themes]()
 * [References]()
- * [Movies/series]()
 * [Moodboard]()
 * [Characters]()
 * [Non-playable characters(NPC)]()
