@@ -10,8 +10,9 @@ Bat Cat Studios is a game development team based in Barcelona which team members
 
 # Index
 
-* [Home](https://github.com/Omicrxn/U.N.Squadron/wiki/Home)
-* [Art Bible](https://github.com/Omicrxn/U.N.Squadron/wiki/Art-Bible)
-* [Game Design Document](https://github.com/Omicrxn/U.N.Squadron/wiki/Game-Design-Document)
-* [Game User Interface Document](https://github.com/Omicrxn/U.N.Squadron/wiki/Game-User-Interface-Document)
-* [Production Plan](https://github.com/Omicrxn/U.N.Squadron/wiki/Production-Plan)
+* [Home](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Home)
+* [Art Bible](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Art-Bible)
+* [Game Design Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Game-Design-Document)
+* [Game User Interface Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Game-User-Interface-Document)
+* [Production Plan](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Production-Plan)
+* [Tech Design Document](https://github.com/Omicrxn/Wasabi-Warriors-RPG/wiki/Art-Bible)
