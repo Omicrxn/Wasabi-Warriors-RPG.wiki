@@ -174,7 +174,6 @@ Puzzles will be scatered throughout the playthrough.
 3. Look for the key of the backdoor of the second restaurant to sneak in.
 4. In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
 5. (While on the elevator, Takada cut out the electricity of the building, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
-6. The elevator goes up to the second highest floor, so it doesn't reach Takada's office. It can only be reached by stairs, but there are a lot of hitmen defending it. Find a way to distract or confuse them so you can go up the stairs without fighting.
 
 # Level Design
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
