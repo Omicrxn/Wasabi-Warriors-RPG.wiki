@@ -3,7 +3,7 @@
 **03/07/2021**<br>
 **TDD v0.1**<br>
 
-# Main Index
+# Index
 
 * [Introduction](#Introduction)
 * [Technical Goals](#Technical-Goals)
