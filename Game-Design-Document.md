@@ -171,21 +171,21 @@ Wasabi Warriors has four main quests for the plot of the narrative which will ha
 Puzzles will be in the dungeon, which is Takada's skyscraper.
 * In the first floor of Takada's skyscraper, find the hitman that has the key to the lift.
   * Defeat all hitman, including the one in the office, who whill drop the key to the elvator (1)
-<br>
+<br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png)
-<br>
+<br><br>
 * (While on the elevator, Takada blocked the elevator so it can't go up anymore, leaving the player stranded in the 20th floor) Find a way to turn the electricity on again.
   * Defeat all hitmen. (1)
   * Go to the computer that controls the elevator. (2)
   * Turn the elevator on again. (3)
-<br>
+<br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle2.png)
-<br>
+<br><br>
 * Open the door to the balcony, where the safe box is.
   * Go to the main computer. (1)
   * Pay attention to the color sequence. (2)
   * Repeat the sequence to unlock the balcony door. (3)
-<br>
+<br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png)
 
 # Level Design
