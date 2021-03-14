@@ -1,4 +1,4 @@
-# Main Index
+# Index
 
 * [Project Description](#Project-Description)
 * [Narrative Structure](#Narrative-Structure)
