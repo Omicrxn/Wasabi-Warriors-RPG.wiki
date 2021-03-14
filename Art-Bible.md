@@ -1,3 +1,18 @@
+# Index
+
+* [About us]()
+* [Art style]()
+ * [Graphic style]()
+ * [Main themes]()
+* [References]()
+ * [Movies/series]()
+* [Moodboard]()
+* [Characters]()
+* [Non-playable characters(NPC)]()
+* [Environments]()
+* [Items]()
+* [Camera]()
+
 ## About us
 
 This project was created for the Project II subject in the Bachelor's degree in Video Game Design and Development, under the supervision of [Ramon Santamaría](https://github.com/raysan5). This project is being developed by the group BatCat Studios.
@@ -120,7 +135,7 @@ Cemetery where Erika is resting in peace and appears her ghost to Kenzo to tell 
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Scenarios/graveyard.gif)
 
-## Items and effects
+## Items
 
 | Item | Description |
 | :---: | :--- |
