@@ -23,6 +23,13 @@
     * [Main Quests](#Main-Quests)
 * [Level Design](#Level-Design)
     * [Maps](#Maps)
+      * [Kenzo House](#Kenzo-House)
+      * [Cemetery](#Cemetery)
+      * [Village](#Village)
+      * [Eiken Restaurant](#Eiken-Restaurant)
+      * [Town](#Town)
+      * [Rei Restaurant](#Rei-Restaurant)
+      * [City](#City)
     * [Puzzles](#Puzzles)
 
 ***
@@ -186,7 +193,7 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 # Level Design
 
 ## Maps
-### Kenzo's House
+### Kenzo House
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
 ### Cemetery
@@ -195,13 +202,13 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 ### Village
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
-### Eiken's Restaurant
+### Eiken Restaurant
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
 ### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
-### Rei's Restaurant
+### Rei Restaurant
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
 ### City
