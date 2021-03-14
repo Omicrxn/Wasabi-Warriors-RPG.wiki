@@ -26,7 +26,7 @@
 A graphic display of the different sprints along with weekly milestones for the team to follow.
 <br><br>
 
-| **SPRINT 1 - 14 / 03 - Wiki**      |
+| #SPRINT 1 - 14 / 03 - Wiki      |
 | ------------- |
 | ![alt text](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/sprint1.png) |
 * Milestone for March 1: 
