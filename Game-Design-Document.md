@@ -12,6 +12,8 @@
 * [Gameplay](#Gameplay)
   * [Core Game Pillars](#Core-Game-Pillars)
   * [Main Mechanics](#Main-Mechanics)
+  * [Core Game Loop](#Core-Game-Loop)
+    * [Respawn & Losing](#Respawn-&-Losing)
   * [Controls](#Controls)
   * [Combat System](#Combat-System)
     * [Abilities](#Abilities)
@@ -110,6 +112,14 @@ Wasabi Warriors has simple mechanics to experience more accessible gameplay with
 | **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or [items](#Items) needed for the combats that can be found around the map. |
 | **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. Each party member is obtained by completing [main quests](#Main-Quests).
 
+## Core Game Loop
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/core_game_loop.png)
+
+### Respawn & Losing
+At the beginning of Wasabi Warriors, the player will appear in front of [Kenzo's house] and starts their gameplay.
+
+On the other hand, when a player loses a party member because it has been defeated, this member will remain inactive until it is revived by the player. The worst case scenario is when the player is completely defeated and loses all the party members, then it will appear a Game Over screen and restart all the game spawning in front on Kenzo's house as well.
+
 ## Controls
 
 | Action | Key | Button |
@@ -162,7 +172,7 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Max Healing** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/big_vial.png"> </p> | Full healing vial that restores all the character’s health points. | +MAX HP |
 | **Reviving Shot** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/revive.png"> </p> | Allows the player to revive a fallen character with half of its health points. | Revive member with MAX HP / 2 |
 | **Hachimaki** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png"> </p> | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
-| **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
+| **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. Obtained through [quests](#Main-Quests). | NaN |
 
 ## Quests
 Wasabi Warriors has four main quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, and some of them will have NPC’s dialogues in order to help the player to find some of the buildings.
@@ -176,18 +186,25 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 # Level Design
 
 ## Maps
+### Kenzo's House
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
 
+### Cemetery
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
 
+### Village
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
+### Eiken's Restaurant
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
+### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
+### Rei's Restaurant
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
+### City
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/bottom_city.png)
