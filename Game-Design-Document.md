@@ -97,7 +97,7 @@ The last challenge is to go there and get the safe box back. They fight Takadaâ€
 
 ## Core Game Pillars
 
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_pillars.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_pillars_icon.png)
 
 * Turn-based Combat: the player will face different enemies in battles(#Combat-System) developed in turns, each player of the player's party or enemy will have one opportunity to attack or defend per turn. In combat, the player will be able to use different [abilities](#abilities) and boost them with [items](#items).
 
