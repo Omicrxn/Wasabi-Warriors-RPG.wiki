@@ -168,8 +168,7 @@ Wasabi Warriors has four main quests for the plot of the narrative which will ha
 4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift, then defeat Kurai Takada in a combat.
 
 ### Puzzles
-Puzzles will be scatered throughout the playthrough. All puzzles are situated in the game’s dungeon, Takada’s skyscraper. All three puzzles will consist in unlocking the building’s lift to take it and ascend until reaching the top floor where the final boss (Kurai Takada) is.
-
+Puzzles will be scatered throughout the playthrough.
 1. Move a wooden box in order to find the hidden door to the basement in Erika's restaurant.
 2. Find an opening in the cemetery fence and change control to your dog to fit in and open the fence from the inside.
 3. Look for the key of the backdoor of the second restaurant to sneak in.
