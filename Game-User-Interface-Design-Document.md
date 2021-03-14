@@ -6,6 +6,8 @@
 * [Battle UI](#Battle-UI)
 * [Sprites](#Sprites)
 
+***
+
 # Main Menu
 ## _Main Menu flow diagram_
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Diagrams/main_menu_diagram.png)
