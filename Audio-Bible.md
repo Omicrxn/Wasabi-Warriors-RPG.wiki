@@ -5,6 +5,8 @@
 * [Sound effects](#Sound-effects)
 * [Technology](#Technology)
 
+***
+
 ## Basic information
 
 **Description:**
