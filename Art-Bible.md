@@ -1,14 +1,13 @@
 # Index
 
 * [About us](#About-us)
-* [Art style]()
-* [References]()
-* [Moodboard]()
-* [Characters]()
-* [Non-playable characters(NPC)]()
-* [Environments]()
-* [Items]()
-* [Camera]()
+* [Art style](#Art-Style)
+* [References](#References)
+* [Moodboard](#Moodboard)
+* [Characters](#Characters)
+* [Environments](#Environments)
+* [Items](#Items)
+* [Camera](#Camera)
 
 ## About us
 
