@@ -6,9 +6,8 @@
   * [Sprint 4](#Sprint-4)
 * [Record of Meetings](#Record-of-Meetings)
   * [First Meeting](#First-Meeting)
-  * [Second Meeting](#Second Meeting)
-  * [Third Meeting](#Third Meeting)
-  * [Forth Meeting](#Forth -Meeting)
+  * [Second Meeting](#Second-Meeting)
+  * [Third Meeting](#Third-Meeting)
 * [Risk and contingency list](#Risk-and-contingency-list)
 
 ***
