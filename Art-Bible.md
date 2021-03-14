@@ -9,6 +9,8 @@
 * [Items](#Items)
 * [Camera](#Camera)
 
+***
+
 ## About us
 
 This project was created for the Project II subject in the Bachelor's degree in Video Game Design and Development, under the supervision of [Ramon Santamaría](https://github.com/raysan5). This project is being developed by the group BatCat Studios.
