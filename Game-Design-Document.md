@@ -185,7 +185,7 @@ The items are a useful option to use before or into combat to boost some stats o
 Wasabi Warriors has four main quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, and some of them will have NPC’s dialogues in order to help the player to find some of the buildings.
 
 ### Main Quests
-1. Visit the cemetery to pay respects for Erika.
+1. Visit the cemetery to pay respects for Erika interacting with her tomb.
 2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.
 3. Find the second key in Rei’s restaurant with the help of Eiken.
 4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.
@@ -194,25 +194,30 @@ Wasabi Warriors has four main quests for the plot of the narrative which will re
 
 ## Maps
 ### Kenzo House
+This location is where the starting point and respawn of the game is found.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
-<br><br>
 
 ### Cemetery
+Here we can find our first [main quest](#Main-Quests).
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
 
 ### Village
+This village is where our player's journey to find the keys start.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
 
 ### Eiken Restaurant
+Here we can find our second [main quest](#Main-Quests) along with the first party member (Eiken) to help us and first vault key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
 
 ### Town
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
 
 ### Rei Restaurant
+Here we can find our third [main quest](#Main-Quests) and party member. This location is where Kenzo finds the third and last key.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
 
 ### City
+Biggest location of the game where the player has to find the skyscraper and defeat all of Kurai Takada's empire.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
 
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/bottom_city.png)
