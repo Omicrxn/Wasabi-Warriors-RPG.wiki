@@ -15,7 +15,7 @@
 * **Options:** pop up a options screen.
 * **Exit:** exits the application.
 
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/MAINMENU.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/main_menu.png)
 
 * **Fullscreen:** toogle fullscreen mode.
 * **Vsync:** toogle vsync.
@@ -23,7 +23,8 @@
 * **Fx:** sound effects volume slider.
 * **Gamepad:** mapping of gamepad buttons.
 * **Return:** return to main menu.
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/OPTIONSMENU.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/options_menu.png)
 
 ## HUD
 ### HUD diagram
@@ -35,7 +36,7 @@
 * **Pause:** pop-ups a pause menu screen.
 
 ### HUD layout
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/HUD.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/hud.png)
 
 ## Pause Menu
 ### _Pause Menu flow diagram_
@@ -45,7 +46,7 @@
 * **Main menu:** exits the game by saving and goes to the main menu.
 
 ### Pause Menu layout
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/PAUSEMENU.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/pause_menu.png)
 
 ## Inventory & Stats Menu
 ### _Inventory & Stats flow diagram_
@@ -54,7 +55,7 @@
 * **Items:** shows item slots, including consumables that can be applied to party members.
 
 ### Inventory & Stats Menu layout
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/INVENTORY.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/inventory_menu.png)
 
 ## Battle UI
 ### _Battle UI flow diagram_
@@ -62,7 +63,7 @@
 
 **Battle UI** shows the available actions that the party members can choose in their respective turns.
 ### Battle UI layout
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/BATTLEUI.png)
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Layouts/battle_ui.png)
 
 ## Sprites
 ### Buttons spritesheet
