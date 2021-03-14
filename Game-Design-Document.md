@@ -7,6 +7,7 @@
     * [In-game Plot](#In-game-Plot)
   * [Characters](#Characters)
     * [Main Characters](#Main-Characters)
+    * [Enemies](#Enemies)
     * [Non-player Characters (NPC)](#Non-player-Characters-(NPC))
 * [Gameplay](#Gameplay)
   * [Core Game Pillars](#Core-Game-Pillars)
@@ -16,10 +17,11 @@
     * [Abilities](#Abilities)
     * [Enemy AI](#Enemy-AI)
   * [Items](#Items)
-  * [Quests & Puzzles](#Quests-&-Puzzles)
+  * [Quests](#Quests)
     * [Main Quests](#Main-Quests)
-    * [Puzzles](#Puzzles)
 * [Level Design](#Level-Design)
+    * [Maps](#Maps)
+    * [Puzzles](#Puzzles)
 
 ***
 
@@ -64,34 +66,36 @@ The last challenge is to go there and get the safe box back. They fight Takada�
 
 | Name | Sprite | Description |
 | :---: | :---: | :--- |
-| Kenzo | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif"> </p> | He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. **Party Member** |
+| Kenzo | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_casual_walking.gif"> </p> | (**Party Member**) He is the main character of this story, a young man from Osaka that since he was a teenager showed a great passion for cooking, but he has never had too many resources. One day, he found Erika, the owner of the best restaurant in the region, and gave Kenzo an opportunity to work there. Since that day, Kenzo is so grateful to Erika and drives every day from Osaka to Otaru to work there. |
 | Erika | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_elder_walking.gif"> </p> | Former chef and owner of one of the best restaurants of the region. She is considered a cuisine genius for her secret "Dragon's Breath" recipe made with wasabi. |
-| Eiken | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif"> </p> | Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. **Party Member** |
-| Rei | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif"> </p> | Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. **Party Member** |
+| Eiken | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traditional_walking.gif"> </p> | (**Party Member**) Skilled and faithful head chef who was Erika's apprentice. He keeps a key to open the secret vault of the recipe that Kenzo is searching for. |
+| Rei | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_baker_walking.gif"> </p> | (**Party Member**) Professional and brilliant previous Erika's apprentice and head chef of the last restaurant that Kenzo is searching for to collect all the keys and face Kurai Takada. |
 
 ### Enemies
 | Name | Sprite | Overview |
 | :---: | :---: | :--- |
-| **Kurai Takada** | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif"> </p> | The main villian of this story and the biggest Erika's competitor. He is responsible of the Erika's murder and has her vault box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. He lives in the highest skyscraper of the city and is the final boss of the game. |
+| **Kurai Takada** | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/old_businessman_walking.gif"> </p> | The main villian of this story and the biggest Erika's competitor. He is responsible of the Erika's murder and has her vault box where is the "Dragon's breath" wasabi recipe, but he doesn't know where are the keys to open it. He lives in the highest skyscraper of the city and is the **final boss of the game**. |
 | Bruiser | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_punk_walking.gif"> </p> | Common enemy bruiser paid by Takada that stole Erika's vault and killed her. |
 | Henchman | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_business_man_walking.gif"> </p> | Enemy found in Takada's skyscraper that will challenge Kenzo to a combat. |
 
 ### Non-player Characters (NPC)
 | Sprite | Overview |
 | :---: | :--- |
-| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif"> </p> | NPC that will tell us where is the first restaurant (Eiken) after completing the first optional quest of the game (dialogue). |
-| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif"> </p> | NPC policeman that will tell us where is the entrance of Takada's skyscraper in the third optional quest of the game (dialogue). |
+| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_trending_walking.gif"> </p> | NPC that will tell us where is the first restaurant (Eiken) after completing the dialogue. |
+| <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/male_traffic_cop_walking.gif"> </p> | NPC policeman that will tell us where is the entrance of Takada's skyscraper in a dialogue. |
 | <p> <img width="48" height="48" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Characters/female_coffe_maid_walking.gif"> </p> | NPC that will offer us a Hachimaki after having a dialogue. |
 
 # Gameplay
 ## Core Game Pillars
-* Turn-based Combat: the player will face different enemies in battles developed in turns, each player or enemy teams will have one opportunity to attack or defend per turn.
 
-* Exploration: the player should investigate into each area and dungeon to search for special and unique objects in order to advance in the story.
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/game_pillars.png)
+* Turn-based Combat: the player will face different enemies in battles developed in turns, each player of the player's party system or enemy will have one opportunity to attack or defend per turn. In combat the player will be able to use different abilities and boost them with items.
 
-* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline and reward the player with a new party member.
+* Exploration: the player should investigate into each area and dungeon to search for common items and special and unique objects in order to advance in the story.
 
-* Social Interaction: cooperation between party members and what other non-playable characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
+* Quests & Progression: the player will have different challenges to complete in order to upgrade different items. The main quests are about collecting the keys mentioned in the storyline that rewards the player with a new party member. The last quest will challenge player's skill while solving the three different puzzles of the dungeon.
+
+* Social Interaction: cooperation between party members and what other non-player characters (NPC) explain is important to know the plot and identify the path to solve the main conflict of the game.
 
 ## Main Mechanics
 Wasabi Warriors has simple mechanics to experience a more accessible gameplay without losing depth in dynamics. The main mechanics aimed to be implemented in the game are:
@@ -99,10 +103,10 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | Mechanic | Description |
 | :---: | :--- |
 | **Movement** | The player can move freely through the map / level areas whether there is a walkable path and it is an unlocked area. |
-| **Combat Attack** | The combat system implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
-| **Combat Defense** | The combat system implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
-| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or items needed for the combats that can be found around the map. |
-| **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. |
+| **Combat Attack** | The [combat System](#Combat-System) implements the mechanic based on causing damage to the opponent (subtracting health points to the selected enemy) in a turn-based battle. It is measured in Damage Points (DP). |
+| **Combat Defense** | The [combat System](#Combat-System) implements the usage of certain items in order to restore health points (HP) or even characters and abilities that in addition allow the player to block attack abilities executed by the opponent. |
+| **Interaction** | The player is allowed to interact with the relevant non-player characters through dialogue and collect objects that have a meaning for the game’s narrative (essential quests required to advance) or [items](#Items) needed for the combats that can be found around the map. |
+| **Party Members** | The player can shift their party member outside a combat and decide to start the battle with one character or another depending on the style of game or opponent that is being faced. It would work as the first Pokémon the player has in the pokeballs before a combat. Each party member is obtained by completing [main quests](#Main-Quests).
 
 ## Controls
 
@@ -117,9 +121,9 @@ Wasabi Warriors has simple mechanics to experience a more accessible gameplay wi
 | **Change between party members** | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/Z_Key_Dark.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/X_Key_Dark.png) | ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_LB.png) ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Controls/XboxSeriesX_RB.png) |
 
 ## Combat System
-The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 4 (so the player can carry all the 4 party members in a battle to fight other 4 enemies).
+The turn-based combat system that Wasabi Warriors implements is the classic type of battle that Pokémon uses for their combats, even with multiple participants at the same time. The maximum size of members in a single combat per side is 3 (so the player can carry all the 3 party members in a battle to fight other 3 enemies as maximum).
 
-The turns will start by the first character (party member) of the player always; on the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
+The turns will start by the first character (party member) of the player always. On the first turn whether if it’s the player or the enemy is useless to use any item to restore HP because all characters will start with their HP at the fullest.
 Then, the rest of turns will be shifting between both sides of the battle and for the player the option to choose the party member to use at the time will be free, but for the enemy will be in order.
 
 ### Abilities
@@ -158,19 +162,39 @@ The items are a useful option to use before or into combat to boost some stats o
 | **Hachimaki** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/headband.png"> </p> | A japanese popular style of headband that symbolizes endurance. The character performs a more powerful attack.  | +50 DP |
 | **Vault Key** <p> <img width="32" height="32" src="https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Items/key.png"> </p> | The special keys that open the secret Erika’s vault containing the Dragon’s Breath recipe. Main item of the game’s story. | NaN |
 
-## Quests & Puzzles
-Wasabi Warriors has four main quests for the plot of the narrative which will have NPC’s dialogues in order to help the player to find some of the buildings.
+## Quests
+Wasabi Warriors has four main quests for the plot of the narrative which will reward the player with a new [party member](#Main-Characters) in Quest 2 and Quest 3, and some of them will have NPC’s dialogues in order to help the player to find some of the buildings.
 
 ### Main Quests
 1. Visit the cemetery to pay respects for Erika.
 2. After visiting the cemetery, go find Eiken’s restaurant and collect the first key.
 3. Find the second key in Rei’s restaurant with the help of Eiken.
-4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift, then defeat Kurai Takada in a combat.
+4. Find Takada’s skyscraper and defeat all henchmen inside. Ascend to the top floor unlocking the lift through completing the three different puzzles, then defeat Kurai Takada in a combat.
 
-### Puzzles
-Puzzles will be in the dungeon, which is Takada's skyscraper.
-* In the first floor of Takada's skyscraper, find the henchmen that has the key to the lift.
-1. Defeat all henchmen, including the one in the office, who whill drop the key to the elvator (1)
+# Level Design
+
+## Maps
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
+
+![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/bottom_city.png)
+
+## Puzzles
+Puzzles will all be in the dungeon, which is Takada's skyscraper, divided in the different floors.
+
+* In the first floor of Takada's skyscraper, find the [henchmen](#Enemies) that has the key to the lift.
+1. Defeat all henchmen, including the one in the office, who whill drop the [key](#Items) to the elvator.
 <br><br>
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle1.png)
 <br><br>
@@ -191,25 +215,3 @@ Puzzles will be in the dungeon, which is Takada's skyscraper.
 ![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/puzzle3.png)
 <br><br>
 
-# Level Design
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/kenzo_house.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/cemetery.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/village.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/eiken_restaurant.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/town.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/rei_restaurant.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/top_city.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/bottom_city.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_first.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_second.png)
-
-![](https://github.com/Omicrxn/Wasabi-Warriors-RPG/blob/master/docs/Wiki/Levels/building_third.png)
